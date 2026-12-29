@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "name": "DocTestKit synthetic regression pack",
+  "cases": [
+    {
+      "id": "invoice",
+      "description": "Labeled fields, date normalization and decimal amounts.",
+      "instruction": "Extract the requested fields. Use only the documents; return null when absent.",
+      "documents": [
+        {
+          "id": "invoice",
+          "path": "pdfs/invoice.pdf",
+          "expected_pages": 1,
+          "page_markers": {
+            "1": "SAMPLE INVOICE A"
+          }
+        }
+      ],
+      "fields": {
+        "invoice_id": "Invoice ID",
+        "invoice_date": "Invoice date",
+        "vendor": "Vendor",
+        "total": "Total",
+        "currency": "Currency"
+      },
+      "expected": {
+        "invoice_id": {
+          "value": "DTK-INV-104",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "invoice",
+            "page": 1
+          },
+          "literal_evidence": true
+        },
+        "invoice_date": {
+          "value": "2026-11-18",
+          "matcher": "date",
+          "citation": {
+            "document_id": "invoice",
+            "page": 1
+          },
+          "literal_evidence": true
+        },
+        "vendor": {
+          "value": "Fictional Cedar Studio",
+          "matcher": "text",
+          "citation": {
+            "document_id": "invoice",
+            "page": 1
+          },
+          "literal_evidence": true
+        },
+        "total": {
+          "value": "1245.50",
+          "matcher": "decimal",
+          "citation": {
+            "document_id": "invoice",
+            "page": 1
+          },
+          "literal_evidence": true
+        },
+        "currency": {
+          "value": "USD",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "invoice",
+            "page": 1
+          },
+          "literal_evidence": true
+        }
+      }
+    },
+    {
+      "id": "revision_conflict",
+      "description": "Conflicting source documents; latest dated record controls.",
+      "instruction": "Use the document with the latest Record date. Extract all fields from that document only.",
+      "documents": [
+        {
+          "id": "profile_old",
+          "path": "pdfs/profile_old.pdf",
+          "expected_pages": 1,
+          "page_markers": {
+            "1": "PROFILE VERSION A"
+          }
+        },
+        {
+          "id": "profile_current",
+          "path": "pdfs/profile_current.pdf",
+          "expected_pages": 1,
+          "page_markers": {
+            "1": "PROFILE VERSION B"
+          }
+        }
+      ],
+      "fields": {
+        "customer_id": "Customer ID",
+        "account_status": "Account status",
+        "city": "City"
+      },
+      "expected": {
+        "customer_id": {
+          "value": "DEMO-219",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "profile_current",
+            "page": 1
+          },
+          "literal_evidence": true
+        },
+        "account_status": {
+          "value": "Active",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "profile_current",
+            "page": 1
+          },
+          "literal_evidence": true
+        },
+        "city": {
+          "value": "Exampleton",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "profile_current",
+            "page": 1
+          },
+          "literal_evidence": true
+        }
+      }
+    },
+    {
+      "id": "missing_field",
+      "description": "Absent phone number must not be invented.",
+      "instruction": "Extract the requested fields. Use only the documents; return null when absent.",
+      "documents": [
+        {
+          "id": "support",
+          "path": "pdfs/support.pdf",
+          "expected_pages": 1,
+          "page_markers": {
+            "1": "SUPPORT REQUEST"
+          }
+        }
+      ],
+      "fields": {
+        "ticket_id": "Ticket ID",
+        "issue": "Issue",
+        "phone": "Phone"
+      },
+      "expected": {
+        "ticket_id": {
+          "value": "DTK-TICKET-8",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "support",
+            "page": 1
+          },
+          "literal_evidence": true
+        },
+        "issue": {
+          "value": "Display flicker",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "support",
+            "page": 1
+          },
+          "literal_evidence": true
+        },
+        "phone": {
+          "value": null,
+          "matcher": "exact",
+          "citation": null,
+          "literal_evidence": true
+        }
+      }
+    },
+    {
+      "id": "multi_page",
+      "description": "Fields on different pages; citations must point to the right page.",
+      "instruction": "Extract the requested fields. Use only the documents; return null when absent.",
+      "documents": [
+        {
+          "id": "delivery",
+          "path": "pdfs/delivery.pdf",
+          "expected_pages": 2,
+          "page_markers": {
+            "1": "DELIVERY SUMMARY",
+            "2": "DELIVERY CONFIRMATION"
+          }
+        }
+      ],
+      "fields": {
+        "order_id": "Order ID",
+        "delivered_packages": "Delivered packages",
+        "delivery_date": "Delivery date",
+        "delivery_status": "Delivery status"
+      },
+      "expected": {
+        "order_id": {
+          "value": "DTK-ORDER-44",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "delivery",
+            "page": 1
+          },
+          "literal_evidence": true
+        },
+        "delivered_packages": {
+          "value": 2,
+          "matcher": "decimal",
+          "citation": {
+            "document_id": "delivery",
+            "page": 2
+          },
+          "literal_evidence": true
+        },
+        "delivery_date": {
+          "value": "2026-12-03",
+          "matcher": "date",
+          "citation": {
+            "document_id": "delivery",
+            "page": 2
+          },
+          "literal_evidence": true
+        },
+        "delivery_status": {
+          "value": "Partial",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "delivery",
+            "page": 2
+          },
+          "literal_evidence": true
+        }
+      }
+    },
+    {
+      "id": "zero_value",
+      "description": "Zero is present data, not a missing value.",
+      "instruction": "Extract the requested fields. Use only the documents; return null when absent.",
+      "documents": [
+        {
+          "id": "inventory",
+          "path": "pdfs/inventory.pdf",
+          "expected_pages": 1,
+          "page_markers": {
+            "1": "INVENTORY SNAPSHOT"
+          }
+        }
+      ],
+      "fields": {
+        "widget_a": "Widget A",
+        "widget_c": "Widget C",
+        "warehouse": "Warehouse"
+      },
+      "expected": {
+        "widget_a": {
+          "value": 7,
+          "matcher": "decimal",
+          "citation": {
+            "document_id": "inventory",
+            "page": 1
+          },
+          "literal_evidence": true
+        },
+        "widget_c": {
+          "value": 0,
+          "matcher": "decimal",
+          "citation": {
+            "document_id": "inventory",
+            "page": 1
+          },
+          "literal_evidence": true
+        },
+        "warehouse": {
+          "value": "Demo North",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "inventory",
+            "page": 1
+          },
+          "literal_evidence": true
+        }
+      }
+    },
+    {
+      "id": "similar_identifiers",
+      "description": "Similar identifiers must not be confused.",
+      "instruction": "Extract the requested fields. Use only the documents; return null when absent.",
+      "documents": [
+        {
+          "id": "identity",
+          "path": "pdfs/identity.pdf",
+          "expected_pages": 1,
+          "page_markers": {
+            "1": "REFERENCE RECORD"
+          }
+        }
+      ],
+      "fields": {
+        "primary_id": "Primary ID",
+        "secondary_id": "Secondary ID",
+        "name": "Name"
+      },
+      "expected": {
+        "primary_id": {
+          "value": "ID-10",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "identity",
+            "page": 1
+          },
+          "literal_evidence": true
+        },
+        "secondary_id": {
+          "value": "ID-100",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "identity",
+            "page": 1
+          },
+          "literal_evidence": true
+        },
+        "name": {
+          "value": "Demo Avery",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "identity",
+            "page": 1
+          },
+          "literal_evidence": true
+        }
+      }
+    }
+  ]
+}

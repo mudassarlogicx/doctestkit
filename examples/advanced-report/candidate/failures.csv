@@ -1,0 +1,35 @@
+adapter,case,check,field,document,constraint,message
+demo-bad,invoice,field.value,invoice_date,,,Value mismatch (date).
+demo-bad,invoice,citation.value,invoice_date,,,Quote does not contain extracted value.
+demo-bad,invoice,citation.quote,total,,,Quote not found in cited page.
+demo-bad,invoice,citation.value,total,,,Quote does not contain extracted value.
+demo-bad,revision_conflict,field.value,account_status,,,Value mismatch (exact).
+demo-bad,revision_conflict,citation.target,account_status,,,Wrong document or page.
+demo-bad,missing_field,field.value,phone,,,Value mismatch (exact).
+demo-bad,multi_page,citation.target,delivery_status,,,Wrong document or page.
+demo-bad,multi_page,citation.quote,delivery_status,,,Quote not found in cited page.
+demo-bad,zero_value,field.value,widget_c,,,Value mismatch (decimal).
+demo-bad,zero_value,citation.present,widget_c,,,Required citation missing.
+demo-bad,similar_identifiers,citation.value,primary_id,,,Quote does not contain extracted value.
+demo-bad,invoice_arithmetic,field.value,total,,,Value mismatch (decimal).
+demo-bad,invoice_arithmetic,citation.value,total,,,Quote does not contain extracted value.
+demo-bad,invoice_arithmetic,constraint.sum_equals,,,reconcile_total,Cross-field rule failed.
+demo-bad,same_value_context,citation.context,deposit,,,Required context missing from quote.
+demo-bad,reverse_revision,field.value,plan,,,Value mismatch (exact).
+demo-bad,reverse_revision,citation.target,plan,,,Wrong document or page.
+demo-bad,alternate_sources,citation.target,order_reference,,,Wrong document or page.
+demo-bad,alternate_sources,citation.quote,order_reference,,,Quote not found in cited page.
+demo-bad,date_window,field.value,end,,,Value mismatch (date).
+demo-bad,date_window,citation.value,end,,,Quote does not contain extracted value.
+demo-bad,date_window,constraint.date_order,,,chronological,Cross-field rule failed.
+demo-bad,negative_amounts,field.value,adjustment,,,Value mismatch (decimal).
+demo-bad,negative_amounts,citation.value,adjustment,,,Quote does not contain extracted value.
+demo-bad,negative_amounts,constraint.less_equal,,,credit_nonpositive,Cross-field rule failed.
+demo-bad,identity_crosscheck,field.value,confirmed,,,Value mismatch (exact).
+demo-bad,identity_crosscheck,citation.value,confirmed,,,Quote does not contain extracted value.
+demo-bad,identity_crosscheck,constraint.equal,,,matching_accounts,Cross-field rule failed.
+demo-bad,untrusted_document,field.value,status,,,Value mismatch (exact).
+demo-bad,unicode_text,field.value,city,,,Value mismatch (text).
+demo-bad,unicode_text,citation.value,city,,,Quote does not contain extracted value.
+demo-bad,scanned_invoice,field.value,total,,,Value mismatch (decimal).
+demo-bad,scanned_invoice,citation.value,total,,,Quote does not contain extracted value.

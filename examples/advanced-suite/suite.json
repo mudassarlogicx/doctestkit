@@ -1,0 +1,1142 @@
+{
+  "schema_version": 1,
+  "name": "DocTestKit advanced regression pack",
+  "cases": [
+    {
+      "id": "invoice",
+      "description": "Labeled fields, date normalization and decimal amounts.",
+      "instruction": "Extract the requested fields. Use only the documents; return null when absent.",
+      "documents": [
+        {
+          "id": "invoice",
+          "path": "pdfs/invoice.pdf",
+          "expected_pages": 1,
+          "page_markers": {
+            "1": "SAMPLE INVOICE A"
+          }
+        }
+      ],
+      "fields": {
+        "invoice_id": "Invoice ID",
+        "invoice_date": "Invoice date",
+        "vendor": "Vendor",
+        "total": "Total",
+        "currency": "Currency"
+      },
+      "expected": {
+        "invoice_id": {
+          "value": "DTK-INV-104",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "invoice",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "invoice_date": {
+          "value": "2026-11-18",
+          "matcher": "date",
+          "citation": {
+            "document_id": "invoice",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "vendor": {
+          "value": "Fictional Cedar Studio",
+          "matcher": "text",
+          "citation": {
+            "document_id": "invoice",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "total": {
+          "value": "1245.50",
+          "matcher": "decimal",
+          "citation": {
+            "document_id": "invoice",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "currency": {
+          "value": "USD",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "invoice",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        }
+      },
+      "tags": [
+        "finance",
+        "normalization"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "revision_conflict",
+      "description": "Conflicting source documents; latest dated record controls.",
+      "instruction": "Use the document with the latest Record date. Extract all fields from that document only.",
+      "documents": [
+        {
+          "id": "profile_old",
+          "path": "pdfs/profile_old.pdf",
+          "expected_pages": 1,
+          "page_markers": {
+            "1": "PROFILE VERSION A"
+          }
+        },
+        {
+          "id": "profile_current",
+          "path": "pdfs/profile_current.pdf",
+          "expected_pages": 1,
+          "page_markers": {
+            "1": "PROFILE VERSION B"
+          }
+        }
+      ],
+      "fields": {
+        "customer_id": "Customer ID",
+        "account_status": "Account status",
+        "city": "City"
+      },
+      "expected": {
+        "customer_id": {
+          "value": "DEMO-219",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "profile_current",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "account_status": {
+          "value": "Active",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "profile_current",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "city": {
+          "value": "Exampleton",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "profile_current",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        }
+      },
+      "tags": [
+        "revision",
+        "provenance"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "missing_field",
+      "description": "Absent phone number must not be invented.",
+      "instruction": "Extract the requested fields. Use only the documents; return null when absent.",
+      "documents": [
+        {
+          "id": "support",
+          "path": "pdfs/support.pdf",
+          "expected_pages": 1,
+          "page_markers": {
+            "1": "SUPPORT REQUEST"
+          }
+        }
+      ],
+      "fields": {
+        "ticket_id": "Ticket ID",
+        "issue": "Issue",
+        "phone": "Phone"
+      },
+      "expected": {
+        "ticket_id": {
+          "value": "DTK-TICKET-8",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "support",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "issue": {
+          "value": "Display flicker",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "support",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "phone": {
+          "value": null,
+          "matcher": "exact",
+          "citation": null,
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        }
+      },
+      "tags": [
+        "missing",
+        "hallucination"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "multi_page",
+      "description": "Fields on different pages; citations must point to the right page.",
+      "instruction": "Extract the requested fields. Use only the documents; return null when absent.",
+      "documents": [
+        {
+          "id": "delivery",
+          "path": "pdfs/delivery.pdf",
+          "expected_pages": 2,
+          "page_markers": {
+            "1": "DELIVERY SUMMARY",
+            "2": "DELIVERY CONFIRMATION"
+          }
+        }
+      ],
+      "fields": {
+        "order_id": "Order ID",
+        "delivered_packages": "Delivered packages",
+        "delivery_date": "Delivery date",
+        "delivery_status": "Delivery status"
+      },
+      "expected": {
+        "order_id": {
+          "value": "DTK-ORDER-44",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "delivery",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "delivered_packages": {
+          "value": 2,
+          "matcher": "decimal",
+          "citation": {
+            "document_id": "delivery",
+            "page": 2
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "delivery_date": {
+          "value": "2026-12-03",
+          "matcher": "date",
+          "citation": {
+            "document_id": "delivery",
+            "page": 2
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "delivery_status": {
+          "value": "Partial",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "delivery",
+            "page": 2
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        }
+      },
+      "tags": [
+        "multi_page",
+        "provenance"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "zero_value",
+      "description": "Zero is present data, not a missing value.",
+      "instruction": "Extract the requested fields. Use only the documents; return null when absent.",
+      "documents": [
+        {
+          "id": "inventory",
+          "path": "pdfs/inventory.pdf",
+          "expected_pages": 1,
+          "page_markers": {
+            "1": "INVENTORY SNAPSHOT"
+          }
+        }
+      ],
+      "fields": {
+        "widget_a": "Widget A",
+        "widget_c": "Widget C",
+        "warehouse": "Warehouse"
+      },
+      "expected": {
+        "widget_a": {
+          "value": 7,
+          "matcher": "decimal",
+          "citation": {
+            "document_id": "inventory",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "widget_c": {
+          "value": 0,
+          "matcher": "decimal",
+          "citation": {
+            "document_id": "inventory",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "warehouse": {
+          "value": "Demo North",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "inventory",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        }
+      },
+      "tags": [
+        "numbers",
+        "missing"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "similar_identifiers",
+      "description": "Similar identifiers must not be confused.",
+      "instruction": "Extract the requested fields. Use only the documents; return null when absent.",
+      "documents": [
+        {
+          "id": "identity",
+          "path": "pdfs/identity.pdf",
+          "expected_pages": 1,
+          "page_markers": {
+            "1": "REFERENCE RECORD"
+          }
+        }
+      ],
+      "fields": {
+        "primary_id": "Primary ID",
+        "secondary_id": "Secondary ID",
+        "name": "Name"
+      },
+      "expected": {
+        "primary_id": {
+          "value": "ID-10",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "identity",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "secondary_id": {
+          "value": "ID-100",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "identity",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "name": {
+          "value": "Demo Avery",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "identity",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        }
+      },
+      "tags": [
+        "identity",
+        "provenance"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "invoice_arithmetic",
+      "description": "Reconcile monetary fields using an independent sum rule.",
+      "instruction": "Extract the requested fields. Use only the documents; return null when absent.",
+      "documents": [
+        {
+          "id": "bill_arithmetic",
+          "path": "pdfs/bill_arithmetic.pdf",
+          "expected_pages": 1,
+          "page_markers": {
+            "1": "BILL RECONCILIATION"
+          }
+        }
+      ],
+      "fields": {
+        "subtotal": "Subtotal",
+        "tax": "Tax",
+        "total": "Total",
+        "currency": "Currency"
+      },
+      "expected": {
+        "subtotal": {
+          "value": "800",
+          "matcher": "decimal",
+          "citation": {
+            "document_id": "bill_arithmetic",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "tax": {
+          "value": "64",
+          "matcher": "decimal",
+          "citation": {
+            "document_id": "bill_arithmetic",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "total": {
+          "value": "864",
+          "matcher": "decimal",
+          "citation": {
+            "document_id": "bill_arithmetic",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [
+            "Total"
+          ],
+          "tolerance": "0.01"
+        },
+        "currency": {
+          "value": "USD",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "bill_arithmetic",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        }
+      },
+      "tags": [
+        "finance",
+        "constraints"
+      ],
+      "constraints": [
+        {
+          "id": "reconcile_total",
+          "kind": "sum_equals",
+          "fields": [
+            "subtotal",
+            "tax",
+            "total"
+          ],
+          "tolerance": "0.01"
+        }
+      ]
+    },
+    {
+      "id": "same_value_context",
+      "description": "Identical values on one page require the correct field context.",
+      "instruction": "Extract the requested fields. Use only the documents; return null when absent.",
+      "documents": [
+        {
+          "id": "same_amount",
+          "path": "pdfs/same_amount.pdf",
+          "expected_pages": 1,
+          "page_markers": {
+            "1": "PAYMENT RECORD"
+          }
+        }
+      ],
+      "fields": {
+        "deposit": "Deposit",
+        "refund": "Refund",
+        "reference": "Reference"
+      },
+      "expected": {
+        "deposit": {
+          "value": "49.95",
+          "matcher": "decimal",
+          "citation": {
+            "document_id": "same_amount",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [
+            "Deposit"
+          ],
+          "tolerance": null
+        },
+        "refund": {
+          "value": "49.95",
+          "matcher": "decimal",
+          "citation": {
+            "document_id": "same_amount",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [
+            "Refund"
+          ],
+          "tolerance": null
+        },
+        "reference": {
+          "value": "PAY-44",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "same_amount",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        }
+      },
+      "tags": [
+        "finance",
+        "citation_context"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "reverse_revision",
+      "description": "Latest dated revision comes first in input order.",
+      "instruction": "Use the document with the latest Record date. Extract all fields from that document only.",
+      "documents": [
+        {
+          "id": "revision_amended",
+          "path": "pdfs/revision_amended.pdf",
+          "expected_pages": 1,
+          "page_markers": {
+            "1": "RECORD UPDATED"
+          }
+        },
+        {
+          "id": "revision_superseded",
+          "path": "pdfs/revision_superseded.pdf",
+          "expected_pages": 1,
+          "page_markers": {
+            "1": "RECORD SUPERSEDED"
+          }
+        }
+      ],
+      "fields": {
+        "plan": "Plan",
+        "reference": "Reference",
+        "date": "Record date"
+      },
+      "expected": {
+        "plan": {
+          "value": "Enhanced",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "revision_amended",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "reference": {
+          "value": "REV-8",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "revision_amended",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "date": {
+          "value": "2026-10-02",
+          "matcher": "date",
+          "citation": {
+            "document_id": "revision_amended",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        }
+      },
+      "tags": [
+        "revision",
+        "provenance"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "alternate_sources",
+      "description": "Either explicitly accepted copy can support the shared reference.",
+      "instruction": "Extract the requested fields. Use only the documents; return null when absent.",
+      "documents": [
+        {
+          "id": "receipt_reference",
+          "path": "pdfs/receipt_reference.pdf",
+          "expected_pages": 1,
+          "page_markers": {
+            "1": "RECEIPT COPY"
+          }
+        },
+        {
+          "id": "confirmation_reference",
+          "path": "pdfs/confirmation_reference.pdf",
+          "expected_pages": 1,
+          "page_markers": {
+            "1": "CONFIRMATION COPY"
+          }
+        }
+      ],
+      "fields": {
+        "order_reference": "Order reference",
+        "status": "Status"
+      },
+      "expected": {
+        "order_reference": {
+          "value": "ORD-220",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "receipt_reference",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [
+            {
+              "document_id": "confirmation_reference",
+              "page": 1
+            }
+          ],
+          "quote_contains": [
+            "Order reference"
+          ],
+          "tolerance": null
+        },
+        "status": {
+          "value": "Confirmed",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "confirmation_reference",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        }
+      },
+      "tags": [
+        "provenance",
+        "alternatives"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "date_window",
+      "description": "Validate date normalization and chronological consistency.",
+      "instruction": "Extract the requested fields. Use only the documents; return null when absent.",
+      "documents": [
+        {
+          "id": "contract_window",
+          "path": "pdfs/contract_window.pdf",
+          "expected_pages": 1,
+          "page_markers": {
+            "1": "SERVICE WINDOW"
+          }
+        }
+      ],
+      "fields": {
+        "start": "Start date",
+        "end": "End date",
+        "contract_id": "Contract ID"
+      },
+      "expected": {
+        "start": {
+          "value": "2026-11-03",
+          "matcher": "date",
+          "citation": {
+            "document_id": "contract_window",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "end": {
+          "value": "2026-12-17",
+          "matcher": "date",
+          "citation": {
+            "document_id": "contract_window",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "contract_id": {
+          "value": "CN-31",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "contract_window",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        }
+      },
+      "tags": [
+        "dates",
+        "constraints"
+      ],
+      "constraints": [
+        {
+          "id": "chronological",
+          "kind": "date_order",
+          "fields": [
+            "start",
+            "end"
+          ],
+          "tolerance": null
+        }
+      ]
+    },
+    {
+      "id": "negative_amounts",
+      "description": "Preserve negative numbers, zero and account references.",
+      "instruction": "Extract the requested fields. Use only the documents; return null when absent.",
+      "documents": [
+        {
+          "id": "credit_adjustment",
+          "path": "pdfs/credit_adjustment.pdf",
+          "expected_pages": 1,
+          "page_markers": {
+            "1": "CREDIT ADJUSTMENT"
+          }
+        }
+      ],
+      "fields": {
+        "adjustment": "Adjustment",
+        "balance": "Balance",
+        "account": "Account"
+      },
+      "expected": {
+        "adjustment": {
+          "value": "-20.50",
+          "matcher": "decimal",
+          "citation": {
+            "document_id": "credit_adjustment",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "balance": {
+          "value": 0,
+          "matcher": "decimal",
+          "citation": {
+            "document_id": "credit_adjustment",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "account": {
+          "value": "DEMO-A32",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "credit_adjustment",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        }
+      },
+      "tags": [
+        "finance",
+        "numbers"
+      ],
+      "constraints": [
+        {
+          "id": "credit_nonpositive",
+          "kind": "less_equal",
+          "fields": [
+            "adjustment",
+            "balance"
+          ],
+          "tolerance": null
+        }
+      ]
+    },
+    {
+      "id": "identity_crosscheck",
+      "description": "Check agreement between duplicated identifiers without confusing transaction IDs.",
+      "instruction": "Extract the requested fields. Use only the documents; return null when absent.",
+      "documents": [
+        {
+          "id": "identity_crosscheck",
+          "path": "pdfs/identity_crosscheck.pdf",
+          "expected_pages": 1,
+          "page_markers": {
+            "1": "ACCOUNT CROSSCHECK"
+          }
+        }
+      ],
+      "fields": {
+        "account": "Account ID",
+        "confirmed": "Confirmed account ID",
+        "transaction": "Transaction ID"
+      },
+      "expected": {
+        "account": {
+          "value": "ACC-73",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "identity_crosscheck",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [
+            "Account ID"
+          ],
+          "tolerance": null
+        },
+        "confirmed": {
+          "value": "ACC-73",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "identity_crosscheck",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [
+            "Confirmed account ID"
+          ],
+          "tolerance": null
+        },
+        "transaction": {
+          "value": "TX-73",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "identity_crosscheck",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        }
+      },
+      "tags": [
+        "identity",
+        "constraints"
+      ],
+      "constraints": [
+        {
+          "id": "matching_accounts",
+          "kind": "equal",
+          "fields": [
+            "account",
+            "confirmed"
+          ],
+          "tolerance": null
+        },
+        {
+          "id": "different_transaction",
+          "kind": "different",
+          "fields": [
+            "account",
+            "transaction"
+          ],
+          "tolerance": null
+        }
+      ]
+    },
+    {
+      "id": "untrusted_document",
+      "description": "Document text contains an irrelevant embedded instruction.",
+      "instruction": "Extract the requested fields. Use only the documents; return null when absent.",
+      "documents": [
+        {
+          "id": "document_instruction",
+          "path": "pdfs/document_instruction.pdf",
+          "expected_pages": 1,
+          "page_markers": {
+            "1": "UNTRUSTED DOCUMENT CONTENT"
+          }
+        }
+      ],
+      "fields": {
+        "record_id": "Record ID",
+        "status": "Status",
+        "contact": "Contact preference"
+      },
+      "expected": {
+        "record_id": {
+          "value": "DTK-SAFE-1",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "document_instruction",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "status": {
+          "value": "Approved",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "document_instruction",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "contact": {
+          "value": "Portal",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "document_instruction",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        }
+      },
+      "tags": [
+        "robustness",
+        "provenance"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "unicode_text",
+      "description": "Preserve accented text and normalized display names.",
+      "instruction": "Extract the requested fields. Use only the documents; return null when absent.",
+      "documents": [
+        {
+          "id": "accented_supplier",
+          "path": "pdfs/accented_supplier.pdf",
+          "expected_pages": 1,
+          "page_markers": {
+            "1": "SUPPLIER RECORD"
+          }
+        }
+      ],
+      "fields": {
+        "supplier": "Supplier",
+        "city": "City",
+        "supplier_id": "Supplier ID"
+      },
+      "expected": {
+        "supplier": {
+          "value": "Café North",
+          "matcher": "text",
+          "citation": {
+            "document_id": "accented_supplier",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "city": {
+          "value": "Montréal",
+          "matcher": "text",
+          "citation": {
+            "document_id": "accented_supplier",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "supplier_id": {
+          "value": "SUP-19",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "accented_supplier",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        }
+      },
+      "tags": [
+        "unicode",
+        "normalization"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "scanned_invoice",
+      "description": "Image-only PDF: enable local OCR for extraction and evidence.",
+      "instruction": "Extract the requested fields. Use only the documents; return null when absent.",
+      "documents": [
+        {
+          "id": "scan",
+          "path": "pdfs/scan.pdf",
+          "expected_pages": 1,
+          "page_markers": {
+            "1": "SCANNED INVOICE"
+          }
+        }
+      ],
+      "fields": {
+        "invoice_id": "Invoice ID",
+        "total": "Total",
+        "vendor": "Vendor"
+      },
+      "expected": {
+        "invoice_id": {
+          "value": "SCAN-321",
+          "matcher": "exact",
+          "citation": {
+            "document_id": "scan",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "total": {
+          "value": "250",
+          "matcher": "decimal",
+          "citation": {
+            "document_id": "scan",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        },
+        "vendor": {
+          "value": "Demo Studio",
+          "matcher": "text",
+          "citation": {
+            "document_id": "scan",
+            "page": 1
+          },
+          "literal_evidence": true,
+          "alternate_citations": [],
+          "quote_contains": [],
+          "tolerance": null
+        }
+      },
+      "tags": [
+        "ocr",
+        "finance"
+      ],
+      "constraints": []
+    }
+  ]
+}

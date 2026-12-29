@@ -1,0 +1,87 @@
+name: CI
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            python: '3.10'
+          - os: ubuntu-latest
+            python: '3.11'
+          - os: ubuntu-latest
+            python: '3.12'
+          - os: ubuntu-latest
+            python: '3.13'
+          - os: windows-latest
+            python: '3.12'
+          - os: macos-latest
+            python: '3.12'
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install package
+        run: python -m pip install .
+      - name: Run regression tests
+        run: python -m unittest discover -s tests -v
+      - name: Generate and evaluate synthetic suite
+        run: |
+          doctestkit init ci-suite --profile advanced
+          doctestkit run ci-suite/suite.json --out ci-report
+          doctestkit mutate ci-suite/suite.json --out ci-mutations
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reports-${{ matrix.os }}-${{ matrix.python }}
+          path: |
+            ci-report/
+            ci-mutations/
+  browser-and-ocr:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install local OCR and browser dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr
+          python -m pip install ".[ocr]" playwright
+          python -m playwright install --with-deps chromium
+      - name: Test OCR and all Python regressions
+        run: python -m unittest discover -s tests -v
+      - name: Optical character recognition smoke test
+        run: |
+          doctestkit init scan-suite --profile advanced --include-scan
+          doctestkit run scan-suite/suite.json --ocr --out scan-report
+      - name: Browser workbench smoke test
+        run: python tests/browser_smoke.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ocr-report
+          path: scan-report/
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install build twine
+      - run: python -m build
+      - run: python -m twine check dist/*
+      - uses: actions/upload-artifact@v4
+        with:
+          name: distribution
+          path: dist/

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DocTestKit Workbench</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar" aria-label="Navigation">
+    <a class="brand" href="#run" aria-label="DocTestKit Workbench"><span class="brand-mark">D<span>✓</span></span><span>DocTestKit<small>WORKBENCH</small></span></a>
+    <nav id="navigation">
+      <button data-nav="run" class="nav-button active"><span class="nav-icon">▸</span> Run suite</button>
+      <button data-nav="cases" class="nav-button"><span class="nav-icon">▤</span> Cases &amp; sources</button>
+      <button data-nav="history" class="nav-button"><span class="nav-icon">◷</span> Run history</button>
+      <button data-nav="regression" class="nav-button"><span class="nav-icon">⇄</span> Regression</button>
+      <button data-nav="result" id="result-nav" class="nav-button" hidden><span class="nav-icon">✓</span> Last result</button>
+    </nav>
+    <div class="sidebar-footer"><span class="status-dot"></span><div>Local workspace<small>v0.2.0 · Open source</small></div></div>
+  </aside>
+  <div class="body">
+    <header class="topbar">
+      <div><span class="eyebrow">WORKSPACE</span><div id="suite-name" class="suite-name">Loading suite…</div></div>
+      <div id="top-settings" class="top-settings"><span class="chip">Loopback only</span></div>
+    </header>
+    <main id="main" tabindex="-1">
+      <div class="loading">Loading your local workbench…</div>
+    </main>
+  </div>
+</div>
+<div id="toast" role="status" aria-live="polite" class="toast" hidden></div>
+</body></html>

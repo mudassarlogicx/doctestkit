@@ -1,0 +1,465 @@
+{
+  "schema_version": 1,
+  "kind": "regression",
+  "suite": "DocTestKit advanced regression pack",
+  "suite_fingerprint": "7906810172819a40f1979c3ed6c3232eb654c754d3baad005b0b5a10667d5c6c",
+  "created_at": "2026-12-26T10:47:31.607125+00:00",
+  "baseline": "baseline",
+  "candidate": "demo-bad",
+  "candidate_passed": false,
+  "passed": false,
+  "summary": {
+    "regressions": 67,
+    "fixes": 0,
+    "baseline_p95_ms": 0.72,
+    "candidate_p95_ms": 0.19
+  },
+  "gates": [
+    {
+      "name": "No new failures",
+      "passed": false
+    },
+    {
+      "name": "Candidate has no failures",
+      "passed": false
+    }
+  ],
+  "changes": [
+    {
+      "case": "invoice",
+      "scope": "case",
+      "name": "invoice",
+      "status": "regressed"
+    },
+    {
+      "case": "invoice",
+      "scope": "field",
+      "name": "invoice_date",
+      "status": "regressed"
+    },
+    {
+      "case": "invoice",
+      "scope": "field",
+      "name": "total",
+      "status": "regressed"
+    },
+    {
+      "case": "invoice",
+      "scope": "check",
+      "name": "field.value",
+      "subject": "invoice_date",
+      "status": "regressed"
+    },
+    {
+      "case": "invoice",
+      "scope": "check",
+      "name": "citation.value",
+      "subject": "invoice_date",
+      "status": "regressed"
+    },
+    {
+      "case": "invoice",
+      "scope": "check",
+      "name": "citation.quote",
+      "subject": "total",
+      "status": "regressed"
+    },
+    {
+      "case": "invoice",
+      "scope": "check",
+      "name": "citation.value",
+      "subject": "total",
+      "status": "regressed"
+    },
+    {
+      "case": "revision_conflict",
+      "scope": "case",
+      "name": "revision_conflict",
+      "status": "regressed"
+    },
+    {
+      "case": "revision_conflict",
+      "scope": "field",
+      "name": "account_status",
+      "status": "regressed"
+    },
+    {
+      "case": "revision_conflict",
+      "scope": "check",
+      "name": "field.value",
+      "subject": "account_status",
+      "status": "regressed"
+    },
+    {
+      "case": "revision_conflict",
+      "scope": "check",
+      "name": "citation.target",
+      "subject": "account_status",
+      "status": "regressed"
+    },
+    {
+      "case": "missing_field",
+      "scope": "case",
+      "name": "missing_field",
+      "status": "regressed"
+    },
+    {
+      "case": "missing_field",
+      "scope": "field",
+      "name": "phone",
+      "status": "regressed"
+    },
+    {
+      "case": "missing_field",
+      "scope": "check",
+      "name": "field.value",
+      "subject": "phone",
+      "status": "regressed"
+    },
+    {
+      "case": "multi_page",
+      "scope": "case",
+      "name": "multi_page",
+      "status": "regressed"
+    },
+    {
+      "case": "multi_page",
+      "scope": "field",
+      "name": "delivery_status",
+      "status": "regressed"
+    },
+    {
+      "case": "multi_page",
+      "scope": "check",
+      "name": "citation.target",
+      "subject": "delivery_status",
+      "status": "regressed"
+    },
+    {
+      "case": "multi_page",
+      "scope": "check",
+      "name": "citation.quote",
+      "subject": "delivery_status",
+      "status": "regressed"
+    },
+    {
+      "case": "zero_value",
+      "scope": "case",
+      "name": "zero_value",
+      "status": "regressed"
+    },
+    {
+      "case": "zero_value",
+      "scope": "field",
+      "name": "widget_c",
+      "status": "regressed"
+    },
+    {
+      "case": "zero_value",
+      "scope": "check",
+      "name": "field.value",
+      "subject": "widget_c",
+      "status": "regressed"
+    },
+    {
+      "case": "zero_value",
+      "scope": "check",
+      "name": "citation.present",
+      "subject": "widget_c",
+      "status": "regressed"
+    },
+    {
+      "case": "similar_identifiers",
+      "scope": "case",
+      "name": "similar_identifiers",
+      "status": "regressed"
+    },
+    {
+      "case": "similar_identifiers",
+      "scope": "field",
+      "name": "primary_id",
+      "status": "regressed"
+    },
+    {
+      "case": "similar_identifiers",
+      "scope": "check",
+      "name": "citation.value",
+      "subject": "primary_id",
+      "status": "regressed"
+    },
+    {
+      "case": "invoice_arithmetic",
+      "scope": "case",
+      "name": "invoice_arithmetic",
+      "status": "regressed"
+    },
+    {
+      "case": "invoice_arithmetic",
+      "scope": "field",
+      "name": "total",
+      "status": "regressed"
+    },
+    {
+      "case": "invoice_arithmetic",
+      "scope": "check",
+      "name": "field.value",
+      "subject": "total",
+      "status": "regressed"
+    },
+    {
+      "case": "invoice_arithmetic",
+      "scope": "check",
+      "name": "citation.value",
+      "subject": "total",
+      "status": "regressed"
+    },
+    {
+      "case": "invoice_arithmetic",
+      "scope": "check",
+      "name": "constraint.sum_equals",
+      "subject": "reconcile_total",
+      "status": "regressed"
+    },
+    {
+      "case": "same_value_context",
+      "scope": "case",
+      "name": "same_value_context",
+      "status": "regressed"
+    },
+    {
+      "case": "same_value_context",
+      "scope": "field",
+      "name": "deposit",
+      "status": "regressed"
+    },
+    {
+      "case": "same_value_context",
+      "scope": "check",
+      "name": "citation.context",
+      "subject": "deposit",
+      "status": "regressed"
+    },
+    {
+      "case": "reverse_revision",
+      "scope": "case",
+      "name": "reverse_revision",
+      "status": "regressed"
+    },
+    {
+      "case": "reverse_revision",
+      "scope": "field",
+      "name": "plan",
+      "status": "regressed"
+    },
+    {
+      "case": "reverse_revision",
+      "scope": "check",
+      "name": "field.value",
+      "subject": "plan",
+      "status": "regressed"
+    },
+    {
+      "case": "reverse_revision",
+      "scope": "check",
+      "name": "citation.target",
+      "subject": "plan",
+      "status": "regressed"
+    },
+    {
+      "case": "alternate_sources",
+      "scope": "case",
+      "name": "alternate_sources",
+      "status": "regressed"
+    },
+    {
+      "case": "alternate_sources",
+      "scope": "field",
+      "name": "order_reference",
+      "status": "regressed"
+    },
+    {
+      "case": "alternate_sources",
+      "scope": "check",
+      "name": "citation.target",
+      "subject": "order_reference",
+      "status": "regressed"
+    },
+    {
+      "case": "alternate_sources",
+      "scope": "check",
+      "name": "citation.quote",
+      "subject": "order_reference",
+      "status": "regressed"
+    },
+    {
+      "case": "date_window",
+      "scope": "case",
+      "name": "date_window",
+      "status": "regressed"
+    },
+    {
+      "case": "date_window",
+      "scope": "field",
+      "name": "end",
+      "status": "regressed"
+    },
+    {
+      "case": "date_window",
+      "scope": "check",
+      "name": "field.value",
+      "subject": "end",
+      "status": "regressed"
+    },
+    {
+      "case": "date_window",
+      "scope": "check",
+      "name": "citation.value",
+      "subject": "end",
+      "status": "regressed"
+    },
+    {
+      "case": "date_window",
+      "scope": "check",
+      "name": "constraint.date_order",
+      "subject": "chronological",
+      "status": "regressed"
+    },
+    {
+      "case": "negative_amounts",
+      "scope": "case",
+      "name": "negative_amounts",
+      "status": "regressed"
+    },
+    {
+      "case": "negative_amounts",
+      "scope": "field",
+      "name": "adjustment",
+      "status": "regressed"
+    },
+    {
+      "case": "negative_amounts",
+      "scope": "check",
+      "name": "field.value",
+      "subject": "adjustment",
+      "status": "regressed"
+    },
+    {
+      "case": "negative_amounts",
+      "scope": "check",
+      "name": "citation.value",
+      "subject": "adjustment",
+      "status": "regressed"
+    },
+    {
+      "case": "negative_amounts",
+      "scope": "check",
+      "name": "constraint.less_equal",
+      "subject": "credit_nonpositive",
+      "status": "regressed"
+    },
+    {
+      "case": "identity_crosscheck",
+      "scope": "case",
+      "name": "identity_crosscheck",
+      "status": "regressed"
+    },
+    {
+      "case": "identity_crosscheck",
+      "scope": "field",
+      "name": "confirmed",
+      "status": "regressed"
+    },
+    {
+      "case": "identity_crosscheck",
+      "scope": "check",
+      "name": "field.value",
+      "subject": "confirmed",
+      "status": "regressed"
+    },
+    {
+      "case": "identity_crosscheck",
+      "scope": "check",
+      "name": "citation.value",
+      "subject": "confirmed",
+      "status": "regressed"
+    },
+    {
+      "case": "identity_crosscheck",
+      "scope": "check",
+      "name": "constraint.equal",
+      "subject": "matching_accounts",
+      "status": "regressed"
+    },
+    {
+      "case": "untrusted_document",
+      "scope": "case",
+      "name": "untrusted_document",
+      "status": "regressed"
+    },
+    {
+      "case": "untrusted_document",
+      "scope": "field",
+      "name": "status",
+      "status": "regressed"
+    },
+    {
+      "case": "untrusted_document",
+      "scope": "check",
+      "name": "field.value",
+      "subject": "status",
+      "status": "regressed"
+    },
+    {
+      "case": "unicode_text",
+      "scope": "case",
+      "name": "unicode_text",
+      "status": "regressed"
+    },
+    {
+      "case": "unicode_text",
+      "scope": "field",
+      "name": "city",
+      "status": "regressed"
+    },
+    {
+      "case": "unicode_text",
+      "scope": "check",
+      "name": "field.value",
+      "subject": "city",
+      "status": "regressed"
+    },
+    {
+      "case": "unicode_text",
+      "scope": "check",
+      "name": "citation.value",
+      "subject": "city",
+      "status": "regressed"
+    },
+    {
+      "case": "scanned_invoice",
+      "scope": "case",
+      "name": "scanned_invoice",
+      "status": "regressed"
+    },
+    {
+      "case": "scanned_invoice",
+      "scope": "field",
+      "name": "total",
+      "status": "regressed"
+    },
+    {
+      "case": "scanned_invoice",
+      "scope": "check",
+      "name": "field.value",
+      "subject": "total",
+      "status": "regressed"
+    },
+    {
+      "case": "scanned_invoice",
+      "scope": "check",
+      "name": "citation.value",
+      "subject": "total",
+      "status": "regressed"
+    }
+  ]
+}

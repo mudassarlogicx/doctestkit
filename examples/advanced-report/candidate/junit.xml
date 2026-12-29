@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites tests="16" failures="16"><testsuite name="demo-bad" tests="16" failures="16" errors="0" time="0.72166"><testcase classname="demo-bad" name="invoice" time="0.00549"><failure message="4 checks failed">field.value invoice_date: Value mismatch (date).
+citation.value invoice_date: Quote does not contain extracted value.
+citation.quote total: Quote not found in cited page.
+citation.value total: Quote does not contain extracted value.</failure></testcase><testcase classname="demo-bad" name="revision_conflict" time="0.005809999999999999"><failure message="2 checks failed">field.value account_status: Value mismatch (exact).
+citation.target account_status: Wrong document or page.</failure></testcase><testcase classname="demo-bad" name="missing_field" time="0.0035499999999999998"><failure message="1 checks failed">field.value phone: Value mismatch (exact).</failure></testcase><testcase classname="demo-bad" name="multi_page" time="0.00545"><failure message="2 checks failed">citation.target delivery_status: Wrong document or page.
+citation.quote delivery_status: Quote not found in cited page.</failure></testcase><testcase classname="demo-bad" name="zero_value" time="0.00307"><failure message="2 checks failed">field.value widget_c: Value mismatch (decimal).
+citation.present widget_c: Required citation missing.</failure></testcase><testcase classname="demo-bad" name="similar_identifiers" time="0.00271"><failure message="1 checks failed">citation.value primary_id: Quote does not contain extracted value.</failure></testcase><testcase classname="demo-bad" name="invoice_arithmetic" time="0.00297"><failure message="3 checks failed">field.value total: Value mismatch (decimal).
+citation.value total: Quote does not contain extracted value.
+constraint.sum_equals reconcile_total: Cross-field rule failed.</failure></testcase><testcase classname="demo-bad" name="same_value_context" time="0.00246"><failure message="1 checks failed">citation.context deposit: Required context missing from quote.</failure></testcase><testcase classname="demo-bad" name="reverse_revision" time="0.00479"><failure message="2 checks failed">field.value plan: Value mismatch (exact).
+citation.target plan: Wrong document or page.</failure></testcase><testcase classname="demo-bad" name="alternate_sources" time="0.00409"><failure message="2 checks failed">citation.target order_reference: Wrong document or page.
+citation.quote order_reference: Quote not found in cited page.</failure></testcase><testcase classname="demo-bad" name="date_window" time="0.0038"><failure message="3 checks failed">field.value end: Value mismatch (date).
+citation.value end: Quote does not contain extracted value.
+constraint.date_order chronological: Cross-field rule failed.</failure></testcase><testcase classname="demo-bad" name="negative_amounts" time="0.0038799999999999998"><failure message="3 checks failed">field.value adjustment: Value mismatch (decimal).
+citation.value adjustment: Quote does not contain extracted value.
+constraint.less_equal credit_nonpositive: Cross-field rule failed.</failure></testcase><testcase classname="demo-bad" name="identity_crosscheck" time="0.00411"><failure message="3 checks failed">field.value confirmed: Value mismatch (exact).
+citation.value confirmed: Quote does not contain extracted value.
+constraint.equal matching_accounts: Cross-field rule failed.</failure></testcase><testcase classname="demo-bad" name="untrusted_document" time="0.0065"><failure message="1 checks failed">field.value status: Value mismatch (exact).</failure></testcase><testcase classname="demo-bad" name="unicode_text" time="0.00372"><failure message="2 checks failed">field.value city: Value mismatch (text).
+citation.value city: Quote does not contain extracted value.</failure></testcase><testcase classname="demo-bad" name="scanned_invoice" time="0.65464"><failure message="2 checks failed">field.value total: Value mismatch (decimal).
+citation.value total: Quote does not contain extracted value.</failure></testcase></testsuite></testsuites>

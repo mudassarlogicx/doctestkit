@@ -1,0 +1,2518 @@
+{
+  "schema_version": 1,
+  "kind": "comparison",
+  "suite": "DocTestKit synthetic regression pack",
+  "suite_fingerprint": "b41756140f26752cb3d506ea40a9fb5e50b4153cec0261c110ee609efe831885",
+  "created_at": "2026-12-26T10:47:26.860318+00:00",
+  "passed": false,
+  "runs": [
+    {
+      "schema_version": 1,
+      "kind": "run",
+      "suite": "DocTestKit synthetic regression pack",
+      "suite_fingerprint": "b41756140f26752cb3d506ea40a9fb5e50b4153cec0261c110ee609efe831885",
+      "adapter": "baseline",
+      "settings": {
+        "ocr": false,
+        "ocr_language": null
+      },
+      "created_at": "2026-12-26T10:47:26.836581+00:00",
+      "values_included": false,
+      "passed": true,
+      "summary": {
+        "cases_total": 6,
+        "cases_passed": 6,
+        "fields_total": 21,
+        "fields_passed": 21,
+        "values_passed": 21,
+        "citations_total": 20,
+        "citations_passed": 20,
+        "checks_total": 165,
+        "checks_passed": 165,
+        "ocr_pages": 0,
+        "adapter_ms": 1.01,
+        "p95_adapter_ms": 0.44,
+        "duration_ms": 30.67,
+        "cases_failed": 0,
+        "fields_failed": 0
+      },
+      "cases": [
+        {
+          "id": "invoice",
+          "description": "Labeled fields, date normalization and decimal amounts.",
+          "tags": [],
+          "passed": true,
+          "fields_total": 5,
+          "fields_passed": 5,
+          "values_passed": 5,
+          "citations_total": 5,
+          "citations_passed": 5,
+          "field_results": {
+            "invoice_id": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "invoice_date": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "vendor": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "total": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "currency": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            }
+          },
+          "checks_total": 36,
+          "checks_passed": 36,
+          "ocr_pages": 0,
+          "adapter_executed": true,
+          "adapter_ms": 0.44,
+          "duration_ms": 6.02,
+          "checks": [
+            {
+              "code": "document.read",
+              "passed": true,
+              "message": "PDF read successfully.",
+              "document": "invoice"
+            },
+            {
+              "code": "document.page_count",
+              "passed": true,
+              "message": "Expected 1 pages; found 1.",
+              "document": "invoice"
+            },
+            {
+              "code": "document.text",
+              "passed": true,
+              "message": "Page 1 contains extractable text (text).",
+              "document": "invoice"
+            },
+            {
+              "code": "document.page_marker",
+              "passed": true,
+              "message": "Page 1 marker verified.",
+              "document": "invoice"
+            },
+            {
+              "code": "adapter.result",
+              "passed": true,
+              "message": "Adapter returned a valid result."
+            },
+            {
+              "code": "fields.unexpected",
+              "passed": true,
+              "message": "No unexpected fields."
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "invoice_id"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "invoice_id"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "invoice_id"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "invoice_id"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "invoice_id"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "invoice_id"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "invoice_date"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (date).",
+              "field": "invoice_date"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "invoice_date"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "invoice_date"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "invoice_date"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "invoice_date"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "vendor"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (text).",
+              "field": "vendor"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "vendor"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "vendor"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "vendor"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "vendor"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "total"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (decimal).",
+              "field": "total"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "total"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "total"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "total"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "total"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "currency"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "currency"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "currency"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "currency"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "currency"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "currency"
+            }
+          ]
+        },
+        {
+          "id": "revision_conflict",
+          "description": "Conflicting source documents; latest dated record controls.",
+          "tags": [],
+          "passed": true,
+          "fields_total": 3,
+          "fields_passed": 3,
+          "values_passed": 3,
+          "citations_total": 3,
+          "citations_passed": 3,
+          "field_results": {
+            "customer_id": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "account_status": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "city": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            }
+          },
+          "checks_total": 28,
+          "checks_passed": 28,
+          "ocr_pages": 0,
+          "adapter_executed": true,
+          "adapter_ms": 0.13,
+          "duration_ms": 7.47,
+          "checks": [
+            {
+              "code": "document.read",
+              "passed": true,
+              "message": "PDF read successfully.",
+              "document": "profile_old"
+            },
+            {
+              "code": "document.page_count",
+              "passed": true,
+              "message": "Expected 1 pages; found 1.",
+              "document": "profile_old"
+            },
+            {
+              "code": "document.text",
+              "passed": true,
+              "message": "Page 1 contains extractable text (text).",
+              "document": "profile_old"
+            },
+            {
+              "code": "document.page_marker",
+              "passed": true,
+              "message": "Page 1 marker verified.",
+              "document": "profile_old"
+            },
+            {
+              "code": "document.read",
+              "passed": true,
+              "message": "PDF read successfully.",
+              "document": "profile_current"
+            },
+            {
+              "code": "document.page_count",
+              "passed": true,
+              "message": "Expected 1 pages; found 1.",
+              "document": "profile_current"
+            },
+            {
+              "code": "document.text",
+              "passed": true,
+              "message": "Page 1 contains extractable text (text).",
+              "document": "profile_current"
+            },
+            {
+              "code": "document.page_marker",
+              "passed": true,
+              "message": "Page 1 marker verified.",
+              "document": "profile_current"
+            },
+            {
+              "code": "adapter.result",
+              "passed": true,
+              "message": "Adapter returned a valid result."
+            },
+            {
+              "code": "fields.unexpected",
+              "passed": true,
+              "message": "No unexpected fields."
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "customer_id"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "customer_id"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "customer_id"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "customer_id"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "customer_id"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "customer_id"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "account_status"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "account_status"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "account_status"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "account_status"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "account_status"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "account_status"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "city"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "city"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "city"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "city"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "city"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "city"
+            }
+          ]
+        },
+        {
+          "id": "missing_field",
+          "description": "Absent phone number must not be invented.",
+          "tags": [],
+          "passed": true,
+          "fields_total": 3,
+          "fields_passed": 3,
+          "values_passed": 3,
+          "citations_total": 2,
+          "citations_passed": 2,
+          "field_results": {
+            "ticket_id": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "issue": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "phone": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": false,
+              "citation_passed": true
+            }
+          },
+          "checks_total": 21,
+          "checks_passed": 21,
+          "ocr_pages": 0,
+          "adapter_executed": true,
+          "adapter_ms": 0.2,
+          "duration_ms": 2.82,
+          "checks": [
+            {
+              "code": "document.read",
+              "passed": true,
+              "message": "PDF read successfully.",
+              "document": "support"
+            },
+            {
+              "code": "document.page_count",
+              "passed": true,
+              "message": "Expected 1 pages; found 1.",
+              "document": "support"
+            },
+            {
+              "code": "document.text",
+              "passed": true,
+              "message": "Page 1 contains extractable text (text).",
+              "document": "support"
+            },
+            {
+              "code": "document.page_marker",
+              "passed": true,
+              "message": "Page 1 marker verified.",
+              "document": "support"
+            },
+            {
+              "code": "adapter.result",
+              "passed": true,
+              "message": "Adapter returned a valid result."
+            },
+            {
+              "code": "fields.unexpected",
+              "passed": true,
+              "message": "No unexpected fields."
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "ticket_id"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "ticket_id"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "ticket_id"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "ticket_id"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "ticket_id"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "ticket_id"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "issue"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "issue"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "issue"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "issue"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "issue"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "issue"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "phone"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "phone"
+            },
+            {
+              "code": "citation.absent",
+              "passed": true,
+              "message": "Missing value has no citation.",
+              "field": "phone"
+            }
+          ]
+        },
+        {
+          "id": "multi_page",
+          "description": "Fields on different pages; citations must point to the right page.",
+          "tags": [],
+          "passed": true,
+          "fields_total": 4,
+          "fields_passed": 4,
+          "values_passed": 4,
+          "citations_total": 4,
+          "citations_passed": 4,
+          "field_results": {
+            "order_id": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "delivered_packages": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "delivery_date": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "delivery_status": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            }
+          },
+          "checks_total": 32,
+          "checks_passed": 32,
+          "ocr_pages": 0,
+          "adapter_executed": true,
+          "adapter_ms": 0.1,
+          "duration_ms": 5.06,
+          "checks": [
+            {
+              "code": "document.read",
+              "passed": true,
+              "message": "PDF read successfully.",
+              "document": "delivery"
+            },
+            {
+              "code": "document.page_count",
+              "passed": true,
+              "message": "Expected 2 pages; found 2.",
+              "document": "delivery"
+            },
+            {
+              "code": "document.text",
+              "passed": true,
+              "message": "Page 1 contains extractable text (text).",
+              "document": "delivery"
+            },
+            {
+              "code": "document.text",
+              "passed": true,
+              "message": "Page 2 contains extractable text (text).",
+              "document": "delivery"
+            },
+            {
+              "code": "document.page_marker",
+              "passed": true,
+              "message": "Page 1 marker verified.",
+              "document": "delivery"
+            },
+            {
+              "code": "document.page_marker",
+              "passed": true,
+              "message": "Page 2 marker verified.",
+              "document": "delivery"
+            },
+            {
+              "code": "adapter.result",
+              "passed": true,
+              "message": "Adapter returned a valid result."
+            },
+            {
+              "code": "fields.unexpected",
+              "passed": true,
+              "message": "No unexpected fields."
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "order_id"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "order_id"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "order_id"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "order_id"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "order_id"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "order_id"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "delivered_packages"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (decimal).",
+              "field": "delivered_packages"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "delivered_packages"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "delivered_packages"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "delivered_packages"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "delivered_packages"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "delivery_date"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (date).",
+              "field": "delivery_date"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "delivery_date"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "delivery_date"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "delivery_date"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "delivery_date"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "delivery_status"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "delivery_status"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "delivery_status"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "delivery_status"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "delivery_status"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "delivery_status"
+            }
+          ]
+        },
+        {
+          "id": "zero_value",
+          "description": "Zero is present data, not a missing value.",
+          "tags": [],
+          "passed": true,
+          "fields_total": 3,
+          "fields_passed": 3,
+          "values_passed": 3,
+          "citations_total": 3,
+          "citations_passed": 3,
+          "field_results": {
+            "widget_a": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "widget_c": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "warehouse": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            }
+          },
+          "checks_total": 24,
+          "checks_passed": 24,
+          "ocr_pages": 0,
+          "adapter_executed": true,
+          "adapter_ms": 0.06,
+          "duration_ms": 2.91,
+          "checks": [
+            {
+              "code": "document.read",
+              "passed": true,
+              "message": "PDF read successfully.",
+              "document": "inventory"
+            },
+            {
+              "code": "document.page_count",
+              "passed": true,
+              "message": "Expected 1 pages; found 1.",
+              "document": "inventory"
+            },
+            {
+              "code": "document.text",
+              "passed": true,
+              "message": "Page 1 contains extractable text (text).",
+              "document": "inventory"
+            },
+            {
+              "code": "document.page_marker",
+              "passed": true,
+              "message": "Page 1 marker verified.",
+              "document": "inventory"
+            },
+            {
+              "code": "adapter.result",
+              "passed": true,
+              "message": "Adapter returned a valid result."
+            },
+            {
+              "code": "fields.unexpected",
+              "passed": true,
+              "message": "No unexpected fields."
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "widget_a"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (decimal).",
+              "field": "widget_a"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "widget_a"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "widget_a"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "widget_a"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "widget_a"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "widget_c"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (decimal).",
+              "field": "widget_c"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "widget_c"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "widget_c"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "widget_c"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "widget_c"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "warehouse"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "warehouse"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "warehouse"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "warehouse"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "warehouse"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "warehouse"
+            }
+          ]
+        },
+        {
+          "id": "similar_identifiers",
+          "description": "Similar identifiers must not be confused.",
+          "tags": [],
+          "passed": true,
+          "fields_total": 3,
+          "fields_passed": 3,
+          "values_passed": 3,
+          "citations_total": 3,
+          "citations_passed": 3,
+          "field_results": {
+            "primary_id": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "secondary_id": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "name": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            }
+          },
+          "checks_total": 24,
+          "checks_passed": 24,
+          "ocr_pages": 0,
+          "adapter_executed": true,
+          "adapter_ms": 0.08,
+          "duration_ms": 2.74,
+          "checks": [
+            {
+              "code": "document.read",
+              "passed": true,
+              "message": "PDF read successfully.",
+              "document": "identity"
+            },
+            {
+              "code": "document.page_count",
+              "passed": true,
+              "message": "Expected 1 pages; found 1.",
+              "document": "identity"
+            },
+            {
+              "code": "document.text",
+              "passed": true,
+              "message": "Page 1 contains extractable text (text).",
+              "document": "identity"
+            },
+            {
+              "code": "document.page_marker",
+              "passed": true,
+              "message": "Page 1 marker verified.",
+              "document": "identity"
+            },
+            {
+              "code": "adapter.result",
+              "passed": true,
+              "message": "Adapter returned a valid result."
+            },
+            {
+              "code": "fields.unexpected",
+              "passed": true,
+              "message": "No unexpected fields."
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "primary_id"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "primary_id"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "primary_id"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "primary_id"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "primary_id"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "primary_id"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "secondary_id"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "secondary_id"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "secondary_id"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "secondary_id"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "secondary_id"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "secondary_id"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "name"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "name"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "name"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "name"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "name"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "kind": "run",
+      "suite": "DocTestKit synthetic regression pack",
+      "suite_fingerprint": "b41756140f26752cb3d506ea40a9fb5e50b4153cec0261c110ee609efe831885",
+      "adapter": "demo-bad",
+      "settings": {
+        "ocr": false,
+        "ocr_language": null
+      },
+      "created_at": "2026-12-26T10:47:26.860262+00:00",
+      "values_included": false,
+      "passed": false,
+      "summary": {
+        "cases_total": 6,
+        "cases_passed": 0,
+        "fields_total": 21,
+        "fields_passed": 14,
+        "values_passed": 17,
+        "citations_total": 20,
+        "citations_passed": 14,
+        "checks_total": 162,
+        "checks_passed": 150,
+        "ocr_pages": 0,
+        "adapter_ms": 0.57,
+        "p95_adapter_ms": 0.13,
+        "duration_ms": 23.21,
+        "cases_failed": 6,
+        "fields_failed": 7
+      },
+      "cases": [
+        {
+          "id": "invoice",
+          "description": "Labeled fields, date normalization and decimal amounts.",
+          "tags": [],
+          "passed": false,
+          "fields_total": 5,
+          "fields_passed": 3,
+          "values_passed": 4,
+          "citations_total": 5,
+          "citations_passed": 3,
+          "field_results": {
+            "invoice_id": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "invoice_date": {
+              "passed": false,
+              "value_passed": false,
+              "citation_required": true,
+              "citation_passed": false
+            },
+            "vendor": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "total": {
+              "passed": false,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": false
+            },
+            "currency": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            }
+          },
+          "checks_total": 36,
+          "checks_passed": 32,
+          "ocr_pages": 0,
+          "adapter_executed": true,
+          "adapter_ms": 0.11,
+          "duration_ms": 3.43,
+          "checks": [
+            {
+              "code": "document.read",
+              "passed": true,
+              "message": "PDF read successfully.",
+              "document": "invoice"
+            },
+            {
+              "code": "document.page_count",
+              "passed": true,
+              "message": "Expected 1 pages; found 1.",
+              "document": "invoice"
+            },
+            {
+              "code": "document.text",
+              "passed": true,
+              "message": "Page 1 contains extractable text (text).",
+              "document": "invoice"
+            },
+            {
+              "code": "document.page_marker",
+              "passed": true,
+              "message": "Page 1 marker verified.",
+              "document": "invoice"
+            },
+            {
+              "code": "adapter.result",
+              "passed": true,
+              "message": "Adapter returned a valid result."
+            },
+            {
+              "code": "fields.unexpected",
+              "passed": true,
+              "message": "No unexpected fields."
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "invoice_id"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "invoice_id"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "invoice_id"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "invoice_id"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "invoice_id"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "invoice_id"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "invoice_date"
+            },
+            {
+              "code": "field.value",
+              "passed": false,
+              "message": "Value mismatch (date).",
+              "field": "invoice_date"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "invoice_date"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "invoice_date"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "invoice_date"
+            },
+            {
+              "code": "citation.value",
+              "passed": false,
+              "message": "Quote does not contain extracted value.",
+              "field": "invoice_date"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "vendor"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (text).",
+              "field": "vendor"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "vendor"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "vendor"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "vendor"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "vendor"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "total"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (decimal).",
+              "field": "total"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "total"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "total"
+            },
+            {
+              "code": "citation.quote",
+              "passed": false,
+              "message": "Quote not found in cited page.",
+              "field": "total"
+            },
+            {
+              "code": "citation.value",
+              "passed": false,
+              "message": "Quote does not contain extracted value.",
+              "field": "total"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "currency"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "currency"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "currency"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "currency"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "currency"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "currency"
+            }
+          ]
+        },
+        {
+          "id": "revision_conflict",
+          "description": "Conflicting source documents; latest dated record controls.",
+          "tags": [],
+          "passed": false,
+          "fields_total": 3,
+          "fields_passed": 2,
+          "values_passed": 2,
+          "citations_total": 3,
+          "citations_passed": 2,
+          "field_results": {
+            "customer_id": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "account_status": {
+              "passed": false,
+              "value_passed": false,
+              "citation_required": true,
+              "citation_passed": false
+            },
+            "city": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            }
+          },
+          "checks_total": 28,
+          "checks_passed": 26,
+          "ocr_pages": 0,
+          "adapter_executed": true,
+          "adapter_ms": 0.13,
+          "duration_ms": 5.46,
+          "checks": [
+            {
+              "code": "document.read",
+              "passed": true,
+              "message": "PDF read successfully.",
+              "document": "profile_old"
+            },
+            {
+              "code": "document.page_count",
+              "passed": true,
+              "message": "Expected 1 pages; found 1.",
+              "document": "profile_old"
+            },
+            {
+              "code": "document.text",
+              "passed": true,
+              "message": "Page 1 contains extractable text (text).",
+              "document": "profile_old"
+            },
+            {
+              "code": "document.page_marker",
+              "passed": true,
+              "message": "Page 1 marker verified.",
+              "document": "profile_old"
+            },
+            {
+              "code": "document.read",
+              "passed": true,
+              "message": "PDF read successfully.",
+              "document": "profile_current"
+            },
+            {
+              "code": "document.page_count",
+              "passed": true,
+              "message": "Expected 1 pages; found 1.",
+              "document": "profile_current"
+            },
+            {
+              "code": "document.text",
+              "passed": true,
+              "message": "Page 1 contains extractable text (text).",
+              "document": "profile_current"
+            },
+            {
+              "code": "document.page_marker",
+              "passed": true,
+              "message": "Page 1 marker verified.",
+              "document": "profile_current"
+            },
+            {
+              "code": "adapter.result",
+              "passed": true,
+              "message": "Adapter returned a valid result."
+            },
+            {
+              "code": "fields.unexpected",
+              "passed": true,
+              "message": "No unexpected fields."
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "customer_id"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "customer_id"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "customer_id"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "customer_id"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "customer_id"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "customer_id"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "account_status"
+            },
+            {
+              "code": "field.value",
+              "passed": false,
+              "message": "Value mismatch (exact).",
+              "field": "account_status"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "account_status"
+            },
+            {
+              "code": "citation.target",
+              "passed": false,
+              "message": "Wrong document or page.",
+              "field": "account_status"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "account_status"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "account_status"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "city"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "city"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "city"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "city"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "city"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "city"
+            }
+          ]
+        },
+        {
+          "id": "missing_field",
+          "description": "Absent phone number must not be invented.",
+          "tags": [],
+          "passed": false,
+          "fields_total": 3,
+          "fields_passed": 2,
+          "values_passed": 2,
+          "citations_total": 2,
+          "citations_passed": 2,
+          "field_results": {
+            "ticket_id": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "issue": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "phone": {
+              "passed": false,
+              "value_passed": false,
+              "citation_required": false,
+              "citation_passed": true
+            }
+          },
+          "checks_total": 21,
+          "checks_passed": 20,
+          "ocr_pages": 0,
+          "adapter_executed": true,
+          "adapter_ms": 0.06,
+          "duration_ms": 2.81,
+          "checks": [
+            {
+              "code": "document.read",
+              "passed": true,
+              "message": "PDF read successfully.",
+              "document": "support"
+            },
+            {
+              "code": "document.page_count",
+              "passed": true,
+              "message": "Expected 1 pages; found 1.",
+              "document": "support"
+            },
+            {
+              "code": "document.text",
+              "passed": true,
+              "message": "Page 1 contains extractable text (text).",
+              "document": "support"
+            },
+            {
+              "code": "document.page_marker",
+              "passed": true,
+              "message": "Page 1 marker verified.",
+              "document": "support"
+            },
+            {
+              "code": "adapter.result",
+              "passed": true,
+              "message": "Adapter returned a valid result."
+            },
+            {
+              "code": "fields.unexpected",
+              "passed": true,
+              "message": "No unexpected fields."
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "ticket_id"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "ticket_id"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "ticket_id"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "ticket_id"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "ticket_id"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "ticket_id"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "issue"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "issue"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "issue"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "issue"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "issue"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "issue"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "phone"
+            },
+            {
+              "code": "field.value",
+              "passed": false,
+              "message": "Value mismatch (exact).",
+              "field": "phone"
+            },
+            {
+              "code": "citation.absent",
+              "passed": true,
+              "message": "Missing value has no citation.",
+              "field": "phone"
+            }
+          ]
+        },
+        {
+          "id": "multi_page",
+          "description": "Fields on different pages; citations must point to the right page.",
+          "tags": [],
+          "passed": false,
+          "fields_total": 4,
+          "fields_passed": 3,
+          "values_passed": 4,
+          "citations_total": 4,
+          "citations_passed": 3,
+          "field_results": {
+            "order_id": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "delivered_packages": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "delivery_date": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "delivery_status": {
+              "passed": false,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": false
+            }
+          },
+          "checks_total": 32,
+          "checks_passed": 30,
+          "ocr_pages": 0,
+          "adapter_executed": true,
+          "adapter_ms": 0.07,
+          "duration_ms": 4.44,
+          "checks": [
+            {
+              "code": "document.read",
+              "passed": true,
+              "message": "PDF read successfully.",
+              "document": "delivery"
+            },
+            {
+              "code": "document.page_count",
+              "passed": true,
+              "message": "Expected 2 pages; found 2.",
+              "document": "delivery"
+            },
+            {
+              "code": "document.text",
+              "passed": true,
+              "message": "Page 1 contains extractable text (text).",
+              "document": "delivery"
+            },
+            {
+              "code": "document.text",
+              "passed": true,
+              "message": "Page 2 contains extractable text (text).",
+              "document": "delivery"
+            },
+            {
+              "code": "document.page_marker",
+              "passed": true,
+              "message": "Page 1 marker verified.",
+              "document": "delivery"
+            },
+            {
+              "code": "document.page_marker",
+              "passed": true,
+              "message": "Page 2 marker verified.",
+              "document": "delivery"
+            },
+            {
+              "code": "adapter.result",
+              "passed": true,
+              "message": "Adapter returned a valid result."
+            },
+            {
+              "code": "fields.unexpected",
+              "passed": true,
+              "message": "No unexpected fields."
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "order_id"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "order_id"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "order_id"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "order_id"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "order_id"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "order_id"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "delivered_packages"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (decimal).",
+              "field": "delivered_packages"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "delivered_packages"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "delivered_packages"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "delivered_packages"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "delivered_packages"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "delivery_date"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (date).",
+              "field": "delivery_date"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "delivery_date"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "delivery_date"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "delivery_date"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "delivery_date"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "delivery_status"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "delivery_status"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "delivery_status"
+            },
+            {
+              "code": "citation.target",
+              "passed": false,
+              "message": "Wrong document or page.",
+              "field": "delivery_status"
+            },
+            {
+              "code": "citation.quote",
+              "passed": false,
+              "message": "Quote not found in cited page.",
+              "field": "delivery_status"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "delivery_status"
+            }
+          ]
+        },
+        {
+          "id": "zero_value",
+          "description": "Zero is present data, not a missing value.",
+          "tags": [],
+          "passed": false,
+          "fields_total": 3,
+          "fields_passed": 2,
+          "values_passed": 2,
+          "citations_total": 3,
+          "citations_passed": 2,
+          "field_results": {
+            "widget_a": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "widget_c": {
+              "passed": false,
+              "value_passed": false,
+              "citation_required": true,
+              "citation_passed": false
+            },
+            "warehouse": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            }
+          },
+          "checks_total": 21,
+          "checks_passed": 19,
+          "ocr_pages": 0,
+          "adapter_executed": true,
+          "adapter_ms": 0.11,
+          "duration_ms": 2.74,
+          "checks": [
+            {
+              "code": "document.read",
+              "passed": true,
+              "message": "PDF read successfully.",
+              "document": "inventory"
+            },
+            {
+              "code": "document.page_count",
+              "passed": true,
+              "message": "Expected 1 pages; found 1.",
+              "document": "inventory"
+            },
+            {
+              "code": "document.text",
+              "passed": true,
+              "message": "Page 1 contains extractable text (text).",
+              "document": "inventory"
+            },
+            {
+              "code": "document.page_marker",
+              "passed": true,
+              "message": "Page 1 marker verified.",
+              "document": "inventory"
+            },
+            {
+              "code": "adapter.result",
+              "passed": true,
+              "message": "Adapter returned a valid result."
+            },
+            {
+              "code": "fields.unexpected",
+              "passed": true,
+              "message": "No unexpected fields."
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "widget_a"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (decimal).",
+              "field": "widget_a"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "widget_a"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "widget_a"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "widget_a"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "widget_a"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "widget_c"
+            },
+            {
+              "code": "field.value",
+              "passed": false,
+              "message": "Value mismatch (decimal).",
+              "field": "widget_c"
+            },
+            {
+              "code": "citation.present",
+              "passed": false,
+              "message": "Required citation missing.",
+              "field": "widget_c"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "warehouse"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "warehouse"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "warehouse"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "warehouse"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "warehouse"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "warehouse"
+            }
+          ]
+        },
+        {
+          "id": "similar_identifiers",
+          "description": "Similar identifiers must not be confused.",
+          "tags": [],
+          "passed": false,
+          "fields_total": 3,
+          "fields_passed": 2,
+          "values_passed": 3,
+          "citations_total": 3,
+          "citations_passed": 2,
+          "field_results": {
+            "primary_id": {
+              "passed": false,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": false
+            },
+            "secondary_id": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            },
+            "name": {
+              "passed": true,
+              "value_passed": true,
+              "citation_required": true,
+              "citation_passed": true
+            }
+          },
+          "checks_total": 24,
+          "checks_passed": 23,
+          "ocr_pages": 0,
+          "adapter_executed": true,
+          "adapter_ms": 0.09,
+          "duration_ms": 2.91,
+          "checks": [
+            {
+              "code": "document.read",
+              "passed": true,
+              "message": "PDF read successfully.",
+              "document": "identity"
+            },
+            {
+              "code": "document.page_count",
+              "passed": true,
+              "message": "Expected 1 pages; found 1.",
+              "document": "identity"
+            },
+            {
+              "code": "document.text",
+              "passed": true,
+              "message": "Page 1 contains extractable text (text).",
+              "document": "identity"
+            },
+            {
+              "code": "document.page_marker",
+              "passed": true,
+              "message": "Page 1 marker verified.",
+              "document": "identity"
+            },
+            {
+              "code": "adapter.result",
+              "passed": true,
+              "message": "Adapter returned a valid result."
+            },
+            {
+              "code": "fields.unexpected",
+              "passed": true,
+              "message": "No unexpected fields."
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "primary_id"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "primary_id"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "primary_id"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "primary_id"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "primary_id"
+            },
+            {
+              "code": "citation.value",
+              "passed": false,
+              "message": "Quote does not contain extracted value.",
+              "field": "primary_id"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "secondary_id"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "secondary_id"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "secondary_id"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "secondary_id"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "secondary_id"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "secondary_id"
+            },
+            {
+              "code": "field.present",
+              "passed": true,
+              "message": "Result field is present.",
+              "field": "name"
+            },
+            {
+              "code": "field.value",
+              "passed": true,
+              "message": "Value matches (exact).",
+              "field": "name"
+            },
+            {
+              "code": "citation.present",
+              "passed": true,
+              "message": "Citation provided.",
+              "field": "name"
+            },
+            {
+              "code": "citation.target",
+              "passed": true,
+              "message": "Correct document and page.",
+              "field": "name"
+            },
+            {
+              "code": "citation.quote",
+              "passed": true,
+              "message": "Quote found in cited page.",
+              "field": "name"
+            },
+            {
+              "code": "citation.value",
+              "passed": true,
+              "message": "Quote contains extracted value.",
+              "field": "name"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

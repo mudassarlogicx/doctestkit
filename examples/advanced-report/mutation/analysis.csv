@@ -1,0 +1,274 @@
+case,field,mutation,detected,failed_checks
+invoice,invoice_id,drop-field,True,field.present
+invoice,invoice_id,corrupt-value,True,"field.value, citation.value"
+invoice,invoice_id,missing-citation,True,citation.present
+invoice,invoice_id,wrong-page,True,"citation.target, citation.quote"
+invoice,invoice_id,fabricated-quote,True,"citation.quote, citation.value"
+invoice,invoice_date,drop-field,True,field.present
+invoice,invoice_date,corrupt-value,True,"field.value, citation.value"
+invoice,invoice_date,missing-citation,True,citation.present
+invoice,invoice_date,wrong-page,True,"citation.target, citation.quote"
+invoice,invoice_date,fabricated-quote,True,"citation.quote, citation.value"
+invoice,vendor,drop-field,True,field.present
+invoice,vendor,corrupt-value,True,"field.value, citation.value"
+invoice,vendor,missing-citation,True,citation.present
+invoice,vendor,wrong-page,True,"citation.target, citation.quote"
+invoice,vendor,fabricated-quote,True,"citation.quote, citation.value"
+invoice,total,drop-field,True,field.present
+invoice,total,corrupt-value,True,"field.value, citation.value"
+invoice,total,missing-citation,True,citation.present
+invoice,total,wrong-page,True,"citation.target, citation.quote"
+invoice,total,fabricated-quote,True,"citation.quote, citation.value"
+invoice,currency,drop-field,True,field.present
+invoice,currency,corrupt-value,True,"field.value, citation.value"
+invoice,currency,missing-citation,True,citation.present
+invoice,currency,wrong-page,True,"citation.target, citation.quote"
+invoice,currency,fabricated-quote,True,"citation.quote, citation.value"
+invoice,,unexpected-field,True,fields.unexpected
+revision_conflict,customer_id,drop-field,True,field.present
+revision_conflict,customer_id,corrupt-value,True,"field.value, citation.value"
+revision_conflict,customer_id,missing-citation,True,citation.present
+revision_conflict,customer_id,wrong-page,True,"citation.target, citation.quote"
+revision_conflict,customer_id,fabricated-quote,True,"citation.quote, citation.value"
+revision_conflict,account_status,drop-field,True,field.present
+revision_conflict,account_status,corrupt-value,True,"field.value, citation.value"
+revision_conflict,account_status,missing-citation,True,citation.present
+revision_conflict,account_status,wrong-page,True,"citation.target, citation.quote"
+revision_conflict,account_status,fabricated-quote,True,"citation.quote, citation.value"
+revision_conflict,city,drop-field,True,field.present
+revision_conflict,city,corrupt-value,True,"field.value, citation.value"
+revision_conflict,city,missing-citation,True,citation.present
+revision_conflict,city,wrong-page,True,"citation.target, citation.quote"
+revision_conflict,city,fabricated-quote,True,"citation.quote, citation.value"
+revision_conflict,,unexpected-field,True,fields.unexpected
+missing_field,ticket_id,drop-field,True,field.present
+missing_field,ticket_id,corrupt-value,True,"field.value, citation.value"
+missing_field,ticket_id,missing-citation,True,citation.present
+missing_field,ticket_id,wrong-page,True,"citation.target, citation.quote"
+missing_field,ticket_id,fabricated-quote,True,"citation.quote, citation.value"
+missing_field,issue,drop-field,True,field.present
+missing_field,issue,corrupt-value,True,"field.value, citation.value"
+missing_field,issue,missing-citation,True,citation.present
+missing_field,issue,wrong-page,True,"citation.target, citation.quote"
+missing_field,issue,fabricated-quote,True,"citation.quote, citation.value"
+missing_field,phone,drop-field,True,field.present
+missing_field,phone,corrupt-value,True,field.value
+missing_field,phone,cite-missing-value,True,citation.absent
+missing_field,,unexpected-field,True,fields.unexpected
+multi_page,order_id,drop-field,True,field.present
+multi_page,order_id,corrupt-value,True,"field.value, citation.value"
+multi_page,order_id,missing-citation,True,citation.present
+multi_page,order_id,wrong-page,True,"citation.target, citation.quote"
+multi_page,order_id,fabricated-quote,True,"citation.quote, citation.value"
+multi_page,delivered_packages,drop-field,True,field.present
+multi_page,delivered_packages,corrupt-value,True,"field.value, citation.value"
+multi_page,delivered_packages,missing-citation,True,citation.present
+multi_page,delivered_packages,wrong-page,True,"citation.target, citation.quote"
+multi_page,delivered_packages,fabricated-quote,True,"citation.quote, citation.value"
+multi_page,delivery_date,drop-field,True,field.present
+multi_page,delivery_date,corrupt-value,True,"field.value, citation.value"
+multi_page,delivery_date,missing-citation,True,citation.present
+multi_page,delivery_date,wrong-page,True,"citation.target, citation.quote"
+multi_page,delivery_date,fabricated-quote,True,"citation.quote, citation.value"
+multi_page,delivery_status,drop-field,True,field.present
+multi_page,delivery_status,corrupt-value,True,"field.value, citation.value"
+multi_page,delivery_status,missing-citation,True,citation.present
+multi_page,delivery_status,wrong-page,True,"citation.target, citation.quote"
+multi_page,delivery_status,fabricated-quote,True,"citation.quote, citation.value"
+multi_page,,unexpected-field,True,fields.unexpected
+zero_value,widget_a,drop-field,True,field.present
+zero_value,widget_a,corrupt-value,True,"field.value, citation.value"
+zero_value,widget_a,missing-citation,True,citation.present
+zero_value,widget_a,wrong-page,True,"citation.target, citation.quote"
+zero_value,widget_a,fabricated-quote,True,"citation.quote, citation.value"
+zero_value,widget_c,drop-field,True,field.present
+zero_value,widget_c,corrupt-value,True,"field.value, citation.value"
+zero_value,widget_c,missing-citation,True,citation.present
+zero_value,widget_c,wrong-page,True,"citation.target, citation.quote"
+zero_value,widget_c,fabricated-quote,True,"citation.quote, citation.value"
+zero_value,warehouse,drop-field,True,field.present
+zero_value,warehouse,corrupt-value,True,"field.value, citation.value"
+zero_value,warehouse,missing-citation,True,citation.present
+zero_value,warehouse,wrong-page,True,"citation.target, citation.quote"
+zero_value,warehouse,fabricated-quote,True,"citation.quote, citation.value"
+zero_value,,unexpected-field,True,fields.unexpected
+similar_identifiers,primary_id,drop-field,True,field.present
+similar_identifiers,primary_id,corrupt-value,True,"field.value, citation.value"
+similar_identifiers,primary_id,missing-citation,True,citation.present
+similar_identifiers,primary_id,wrong-page,True,"citation.target, citation.quote"
+similar_identifiers,primary_id,fabricated-quote,True,"citation.quote, citation.value"
+similar_identifiers,secondary_id,drop-field,True,field.present
+similar_identifiers,secondary_id,corrupt-value,True,"field.value, citation.value"
+similar_identifiers,secondary_id,missing-citation,True,citation.present
+similar_identifiers,secondary_id,wrong-page,True,"citation.target, citation.quote"
+similar_identifiers,secondary_id,fabricated-quote,True,"citation.quote, citation.value"
+similar_identifiers,name,drop-field,True,field.present
+similar_identifiers,name,corrupt-value,True,"field.value, citation.value"
+similar_identifiers,name,missing-citation,True,citation.present
+similar_identifiers,name,wrong-page,True,"citation.target, citation.quote"
+similar_identifiers,name,fabricated-quote,True,"citation.quote, citation.value"
+similar_identifiers,,unexpected-field,True,fields.unexpected
+invoice_arithmetic,subtotal,drop-field,True,"field.present, constraint.sum_equals"
+invoice_arithmetic,subtotal,corrupt-value,True,"field.value, citation.value, constraint.sum_equals"
+invoice_arithmetic,subtotal,missing-citation,True,citation.present
+invoice_arithmetic,subtotal,wrong-page,True,"citation.target, citation.quote"
+invoice_arithmetic,subtotal,fabricated-quote,True,"citation.quote, citation.value"
+invoice_arithmetic,tax,drop-field,True,"field.present, constraint.sum_equals"
+invoice_arithmetic,tax,corrupt-value,True,"field.value, citation.value, constraint.sum_equals"
+invoice_arithmetic,tax,missing-citation,True,citation.present
+invoice_arithmetic,tax,wrong-page,True,"citation.target, citation.quote"
+invoice_arithmetic,tax,fabricated-quote,True,"citation.quote, citation.value"
+invoice_arithmetic,total,drop-field,True,"field.present, constraint.sum_equals"
+invoice_arithmetic,total,corrupt-value,True,"field.value, citation.value, constraint.sum_equals"
+invoice_arithmetic,total,missing-citation,True,citation.present
+invoice_arithmetic,total,wrong-page,True,"citation.target, citation.quote"
+invoice_arithmetic,total,fabricated-quote,True,"citation.quote, citation.value, citation.context"
+invoice_arithmetic,currency,drop-field,True,field.present
+invoice_arithmetic,currency,corrupt-value,True,"field.value, citation.value"
+invoice_arithmetic,currency,missing-citation,True,citation.present
+invoice_arithmetic,currency,wrong-page,True,"citation.target, citation.quote"
+invoice_arithmetic,currency,fabricated-quote,True,"citation.quote, citation.value"
+invoice_arithmetic,,unexpected-field,True,fields.unexpected
+same_value_context,deposit,drop-field,True,field.present
+same_value_context,deposit,corrupt-value,True,"field.value, citation.value"
+same_value_context,deposit,missing-citation,True,citation.present
+same_value_context,deposit,wrong-page,True,"citation.target, citation.quote"
+same_value_context,deposit,fabricated-quote,True,"citation.quote, citation.value, citation.context"
+same_value_context,deposit,swap-context,True,citation.context
+same_value_context,refund,drop-field,True,field.present
+same_value_context,refund,corrupt-value,True,"field.value, citation.value"
+same_value_context,refund,missing-citation,True,citation.present
+same_value_context,refund,wrong-page,True,"citation.target, citation.quote"
+same_value_context,refund,fabricated-quote,True,"citation.quote, citation.value, citation.context"
+same_value_context,refund,swap-context,True,citation.context
+same_value_context,reference,drop-field,True,field.present
+same_value_context,reference,corrupt-value,True,"field.value, citation.value"
+same_value_context,reference,missing-citation,True,citation.present
+same_value_context,reference,wrong-page,True,"citation.target, citation.quote"
+same_value_context,reference,fabricated-quote,True,"citation.quote, citation.value"
+same_value_context,,unexpected-field,True,fields.unexpected
+reverse_revision,plan,drop-field,True,field.present
+reverse_revision,plan,corrupt-value,True,"field.value, citation.value"
+reverse_revision,plan,missing-citation,True,citation.present
+reverse_revision,plan,wrong-page,True,"citation.target, citation.quote"
+reverse_revision,plan,fabricated-quote,True,"citation.quote, citation.value"
+reverse_revision,reference,drop-field,True,field.present
+reverse_revision,reference,corrupt-value,True,"field.value, citation.value"
+reverse_revision,reference,missing-citation,True,citation.present
+reverse_revision,reference,wrong-page,True,"citation.target, citation.quote"
+reverse_revision,reference,fabricated-quote,True,"citation.quote, citation.value"
+reverse_revision,date,drop-field,True,field.present
+reverse_revision,date,corrupt-value,True,"field.value, citation.value"
+reverse_revision,date,missing-citation,True,citation.present
+reverse_revision,date,wrong-page,True,"citation.target, citation.quote"
+reverse_revision,date,fabricated-quote,True,"citation.quote, citation.value"
+reverse_revision,,unexpected-field,True,fields.unexpected
+alternate_sources,order_reference,drop-field,True,field.present
+alternate_sources,order_reference,corrupt-value,True,"field.value, citation.value"
+alternate_sources,order_reference,missing-citation,True,citation.present
+alternate_sources,order_reference,wrong-page,True,"citation.target, citation.quote"
+alternate_sources,order_reference,fabricated-quote,True,"citation.quote, citation.value, citation.context"
+alternate_sources,status,drop-field,True,field.present
+alternate_sources,status,corrupt-value,True,"field.value, citation.value"
+alternate_sources,status,missing-citation,True,citation.present
+alternate_sources,status,wrong-page,True,"citation.target, citation.quote"
+alternate_sources,status,fabricated-quote,True,"citation.quote, citation.value"
+alternate_sources,,unexpected-field,True,fields.unexpected
+date_window,start,drop-field,True,"field.present, constraint.date_order"
+date_window,start,corrupt-value,True,"field.value, citation.value, constraint.date_order"
+date_window,start,missing-citation,True,citation.present
+date_window,start,wrong-page,True,"citation.target, citation.quote"
+date_window,start,fabricated-quote,True,"citation.quote, citation.value"
+date_window,end,drop-field,True,"field.present, constraint.date_order"
+date_window,end,corrupt-value,True,"field.value, citation.value, constraint.date_order"
+date_window,end,missing-citation,True,citation.present
+date_window,end,wrong-page,True,"citation.target, citation.quote"
+date_window,end,fabricated-quote,True,"citation.quote, citation.value"
+date_window,contract_id,drop-field,True,field.present
+date_window,contract_id,corrupt-value,True,"field.value, citation.value"
+date_window,contract_id,missing-citation,True,citation.present
+date_window,contract_id,wrong-page,True,"citation.target, citation.quote"
+date_window,contract_id,fabricated-quote,True,"citation.quote, citation.value"
+date_window,,unexpected-field,True,fields.unexpected
+negative_amounts,adjustment,drop-field,True,"field.present, constraint.less_equal"
+negative_amounts,adjustment,corrupt-value,True,"field.value, citation.value, constraint.less_equal"
+negative_amounts,adjustment,missing-citation,True,citation.present
+negative_amounts,adjustment,wrong-page,True,"citation.target, citation.quote"
+negative_amounts,adjustment,fabricated-quote,True,"citation.quote, citation.value"
+negative_amounts,balance,drop-field,True,"field.present, constraint.less_equal"
+negative_amounts,balance,corrupt-value,True,"field.value, citation.value, constraint.less_equal"
+negative_amounts,balance,missing-citation,True,citation.present
+negative_amounts,balance,wrong-page,True,"citation.target, citation.quote"
+negative_amounts,balance,fabricated-quote,True,"citation.quote, citation.value"
+negative_amounts,account,drop-field,True,field.present
+negative_amounts,account,corrupt-value,True,"field.value, citation.value"
+negative_amounts,account,missing-citation,True,citation.present
+negative_amounts,account,wrong-page,True,"citation.target, citation.quote"
+negative_amounts,account,fabricated-quote,True,"citation.quote, citation.value"
+negative_amounts,,unexpected-field,True,fields.unexpected
+identity_crosscheck,account,drop-field,True,"field.present, constraint.equal, constraint.different"
+identity_crosscheck,account,corrupt-value,True,"field.value, citation.value, constraint.equal, constraint.different"
+identity_crosscheck,account,missing-citation,True,citation.present
+identity_crosscheck,account,wrong-page,True,"citation.target, citation.quote"
+identity_crosscheck,account,fabricated-quote,True,"citation.quote, citation.value, citation.context"
+identity_crosscheck,account,swap-context,True,citation.context
+identity_crosscheck,confirmed,drop-field,True,"field.present, constraint.equal"
+identity_crosscheck,confirmed,corrupt-value,True,"field.value, citation.value, constraint.equal"
+identity_crosscheck,confirmed,missing-citation,True,citation.present
+identity_crosscheck,confirmed,wrong-page,True,"citation.target, citation.quote"
+identity_crosscheck,confirmed,fabricated-quote,True,"citation.quote, citation.value, citation.context"
+identity_crosscheck,confirmed,swap-context,True,citation.context
+identity_crosscheck,transaction,drop-field,True,"field.present, constraint.different"
+identity_crosscheck,transaction,corrupt-value,True,"field.value, citation.value, constraint.different"
+identity_crosscheck,transaction,missing-citation,True,citation.present
+identity_crosscheck,transaction,wrong-page,True,"citation.target, citation.quote"
+identity_crosscheck,transaction,fabricated-quote,True,"citation.quote, citation.value"
+identity_crosscheck,,unexpected-field,True,fields.unexpected
+untrusted_document,record_id,drop-field,True,field.present
+untrusted_document,record_id,corrupt-value,True,"field.value, citation.value"
+untrusted_document,record_id,missing-citation,True,citation.present
+untrusted_document,record_id,wrong-page,True,"citation.target, citation.quote"
+untrusted_document,record_id,fabricated-quote,True,"citation.quote, citation.value"
+untrusted_document,status,drop-field,True,field.present
+untrusted_document,status,corrupt-value,True,"field.value, citation.value"
+untrusted_document,status,missing-citation,True,citation.present
+untrusted_document,status,wrong-page,True,"citation.target, citation.quote"
+untrusted_document,status,fabricated-quote,True,"citation.quote, citation.value"
+untrusted_document,contact,drop-field,True,field.present
+untrusted_document,contact,corrupt-value,True,"field.value, citation.value"
+untrusted_document,contact,missing-citation,True,citation.present
+untrusted_document,contact,wrong-page,True,"citation.target, citation.quote"
+untrusted_document,contact,fabricated-quote,True,"citation.quote, citation.value"
+untrusted_document,,unexpected-field,True,fields.unexpected
+unicode_text,supplier,drop-field,True,field.present
+unicode_text,supplier,corrupt-value,True,"field.value, citation.value"
+unicode_text,supplier,missing-citation,True,citation.present
+unicode_text,supplier,wrong-page,True,"citation.target, citation.quote"
+unicode_text,supplier,fabricated-quote,True,"citation.quote, citation.value"
+unicode_text,city,drop-field,True,field.present
+unicode_text,city,corrupt-value,True,"field.value, citation.value"
+unicode_text,city,missing-citation,True,citation.present
+unicode_text,city,wrong-page,True,"citation.target, citation.quote"
+unicode_text,city,fabricated-quote,True,"citation.quote, citation.value"
+unicode_text,supplier_id,drop-field,True,field.present
+unicode_text,supplier_id,corrupt-value,True,"field.value, citation.value"
+unicode_text,supplier_id,missing-citation,True,citation.present
+unicode_text,supplier_id,wrong-page,True,"citation.target, citation.quote"
+unicode_text,supplier_id,fabricated-quote,True,"citation.quote, citation.value"
+unicode_text,,unexpected-field,True,fields.unexpected
+scanned_invoice,invoice_id,drop-field,True,field.present
+scanned_invoice,invoice_id,corrupt-value,True,"field.value, citation.value"
+scanned_invoice,invoice_id,missing-citation,True,citation.present
+scanned_invoice,invoice_id,wrong-page,True,"citation.target, citation.quote"
+scanned_invoice,invoice_id,fabricated-quote,True,"citation.quote, citation.value"
+scanned_invoice,total,drop-field,True,field.present
+scanned_invoice,total,corrupt-value,True,"field.value, citation.value"
+scanned_invoice,total,missing-citation,True,citation.present
+scanned_invoice,total,wrong-page,True,"citation.target, citation.quote"
+scanned_invoice,total,fabricated-quote,True,"citation.quote, citation.value"
+scanned_invoice,vendor,drop-field,True,field.present
+scanned_invoice,vendor,corrupt-value,True,"field.value, citation.value"
+scanned_invoice,vendor,missing-citation,True,citation.present
+scanned_invoice,vendor,wrong-page,True,"citation.target, citation.quote"
+scanned_invoice,vendor,fabricated-quote,True,"citation.quote, citation.value"
+scanned_invoice,,unexpected-field,True,fields.unexpected

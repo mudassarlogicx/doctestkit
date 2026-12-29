@@ -1,0 +1,2690 @@
+{
+  "schema_version": 1,
+  "kind": "mutation",
+  "suite": "DocTestKit advanced regression pack",
+  "suite_fingerprint": "7906810172819a40f1979c3ed6c3232eb654c754d3baad005b0b5a10667d5c6c",
+  "adapter": "baseline",
+  "created_at": "2026-12-26T10:47:31.239733+00:00",
+  "passed": true,
+  "summary": {
+    "mutations_total": 273,
+    "mutations_detected": 273,
+    "mutations_survived": 0,
+    "detection_percent": 100.0,
+    "baseline_cases_passed": 16,
+    "baseline_cases_total": 16,
+    "truncated": false
+  },
+  "by_type": {
+    "drop-field": {
+      "total": 51,
+      "detected": 51
+    },
+    "corrupt-value": {
+      "total": 51,
+      "detected": 51
+    },
+    "missing-citation": {
+      "total": 50,
+      "detected": 50
+    },
+    "wrong-page": {
+      "total": 50,
+      "detected": 50
+    },
+    "fabricated-quote": {
+      "total": 50,
+      "detected": 50
+    },
+    "unexpected-field": {
+      "total": 16,
+      "detected": 16
+    },
+    "cite-missing-value": {
+      "total": 1,
+      "detected": 1
+    },
+    "swap-context": {
+      "total": 4,
+      "detected": 4
+    }
+  },
+  "skipped_cases": [],
+  "mutations": [
+    {
+      "case": "invoice",
+      "field": "invoice_id",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "invoice_id",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "invoice_id",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "invoice_id",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "invoice_id",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "invoice_date",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "invoice_date",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "invoice_date",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "invoice_date",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "invoice_date",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "vendor",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "vendor",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "vendor",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "vendor",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "vendor",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "total",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "total",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "total",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "total",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "total",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "currency",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "currency",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "currency",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "currency",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "currency",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "invoice",
+      "field": "",
+      "mutation": "unexpected-field",
+      "detected": true,
+      "failed_checks": [
+        "fields.unexpected"
+      ]
+    },
+    {
+      "case": "revision_conflict",
+      "field": "customer_id",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "revision_conflict",
+      "field": "customer_id",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "revision_conflict",
+      "field": "customer_id",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "revision_conflict",
+      "field": "customer_id",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "revision_conflict",
+      "field": "customer_id",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "revision_conflict",
+      "field": "account_status",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "revision_conflict",
+      "field": "account_status",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "revision_conflict",
+      "field": "account_status",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "revision_conflict",
+      "field": "account_status",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "revision_conflict",
+      "field": "account_status",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "revision_conflict",
+      "field": "city",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "revision_conflict",
+      "field": "city",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "revision_conflict",
+      "field": "city",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "revision_conflict",
+      "field": "city",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "revision_conflict",
+      "field": "city",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "revision_conflict",
+      "field": "",
+      "mutation": "unexpected-field",
+      "detected": true,
+      "failed_checks": [
+        "fields.unexpected"
+      ]
+    },
+    {
+      "case": "missing_field",
+      "field": "ticket_id",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "missing_field",
+      "field": "ticket_id",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "missing_field",
+      "field": "ticket_id",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "missing_field",
+      "field": "ticket_id",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "missing_field",
+      "field": "ticket_id",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "missing_field",
+      "field": "issue",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "missing_field",
+      "field": "issue",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "missing_field",
+      "field": "issue",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "missing_field",
+      "field": "issue",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "missing_field",
+      "field": "issue",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "missing_field",
+      "field": "phone",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "missing_field",
+      "field": "phone",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value"
+      ]
+    },
+    {
+      "case": "missing_field",
+      "field": "phone",
+      "mutation": "cite-missing-value",
+      "detected": true,
+      "failed_checks": [
+        "citation.absent"
+      ]
+    },
+    {
+      "case": "missing_field",
+      "field": "",
+      "mutation": "unexpected-field",
+      "detected": true,
+      "failed_checks": [
+        "fields.unexpected"
+      ]
+    },
+    {
+      "case": "multi_page",
+      "field": "order_id",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "multi_page",
+      "field": "order_id",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "multi_page",
+      "field": "order_id",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "multi_page",
+      "field": "order_id",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "multi_page",
+      "field": "order_id",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "multi_page",
+      "field": "delivered_packages",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "multi_page",
+      "field": "delivered_packages",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "multi_page",
+      "field": "delivered_packages",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "multi_page",
+      "field": "delivered_packages",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "multi_page",
+      "field": "delivered_packages",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "multi_page",
+      "field": "delivery_date",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "multi_page",
+      "field": "delivery_date",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "multi_page",
+      "field": "delivery_date",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "multi_page",
+      "field": "delivery_date",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "multi_page",
+      "field": "delivery_date",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "multi_page",
+      "field": "delivery_status",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "multi_page",
+      "field": "delivery_status",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "multi_page",
+      "field": "delivery_status",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "multi_page",
+      "field": "delivery_status",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "multi_page",
+      "field": "delivery_status",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "multi_page",
+      "field": "",
+      "mutation": "unexpected-field",
+      "detected": true,
+      "failed_checks": [
+        "fields.unexpected"
+      ]
+    },
+    {
+      "case": "zero_value",
+      "field": "widget_a",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "zero_value",
+      "field": "widget_a",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "zero_value",
+      "field": "widget_a",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "zero_value",
+      "field": "widget_a",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "zero_value",
+      "field": "widget_a",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "zero_value",
+      "field": "widget_c",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "zero_value",
+      "field": "widget_c",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "zero_value",
+      "field": "widget_c",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "zero_value",
+      "field": "widget_c",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "zero_value",
+      "field": "widget_c",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "zero_value",
+      "field": "warehouse",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "zero_value",
+      "field": "warehouse",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "zero_value",
+      "field": "warehouse",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "zero_value",
+      "field": "warehouse",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "zero_value",
+      "field": "warehouse",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "zero_value",
+      "field": "",
+      "mutation": "unexpected-field",
+      "detected": true,
+      "failed_checks": [
+        "fields.unexpected"
+      ]
+    },
+    {
+      "case": "similar_identifiers",
+      "field": "primary_id",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "similar_identifiers",
+      "field": "primary_id",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "similar_identifiers",
+      "field": "primary_id",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "similar_identifiers",
+      "field": "primary_id",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "similar_identifiers",
+      "field": "primary_id",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "similar_identifiers",
+      "field": "secondary_id",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "similar_identifiers",
+      "field": "secondary_id",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "similar_identifiers",
+      "field": "secondary_id",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "similar_identifiers",
+      "field": "secondary_id",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "similar_identifiers",
+      "field": "secondary_id",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "similar_identifiers",
+      "field": "name",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "similar_identifiers",
+      "field": "name",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "similar_identifiers",
+      "field": "name",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "similar_identifiers",
+      "field": "name",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "similar_identifiers",
+      "field": "name",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "similar_identifiers",
+      "field": "",
+      "mutation": "unexpected-field",
+      "detected": true,
+      "failed_checks": [
+        "fields.unexpected"
+      ]
+    },
+    {
+      "case": "invoice_arithmetic",
+      "field": "subtotal",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present",
+        "constraint.sum_equals"
+      ]
+    },
+    {
+      "case": "invoice_arithmetic",
+      "field": "subtotal",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value",
+        "constraint.sum_equals"
+      ]
+    },
+    {
+      "case": "invoice_arithmetic",
+      "field": "subtotal",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "invoice_arithmetic",
+      "field": "subtotal",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "invoice_arithmetic",
+      "field": "subtotal",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "invoice_arithmetic",
+      "field": "tax",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present",
+        "constraint.sum_equals"
+      ]
+    },
+    {
+      "case": "invoice_arithmetic",
+      "field": "tax",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value",
+        "constraint.sum_equals"
+      ]
+    },
+    {
+      "case": "invoice_arithmetic",
+      "field": "tax",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "invoice_arithmetic",
+      "field": "tax",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "invoice_arithmetic",
+      "field": "tax",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "invoice_arithmetic",
+      "field": "total",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present",
+        "constraint.sum_equals"
+      ]
+    },
+    {
+      "case": "invoice_arithmetic",
+      "field": "total",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value",
+        "constraint.sum_equals"
+      ]
+    },
+    {
+      "case": "invoice_arithmetic",
+      "field": "total",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "invoice_arithmetic",
+      "field": "total",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "invoice_arithmetic",
+      "field": "total",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value",
+        "citation.context"
+      ]
+    },
+    {
+      "case": "invoice_arithmetic",
+      "field": "currency",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "invoice_arithmetic",
+      "field": "currency",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "invoice_arithmetic",
+      "field": "currency",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "invoice_arithmetic",
+      "field": "currency",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "invoice_arithmetic",
+      "field": "currency",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "invoice_arithmetic",
+      "field": "",
+      "mutation": "unexpected-field",
+      "detected": true,
+      "failed_checks": [
+        "fields.unexpected"
+      ]
+    },
+    {
+      "case": "same_value_context",
+      "field": "deposit",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "same_value_context",
+      "field": "deposit",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "same_value_context",
+      "field": "deposit",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "same_value_context",
+      "field": "deposit",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "same_value_context",
+      "field": "deposit",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value",
+        "citation.context"
+      ]
+    },
+    {
+      "case": "same_value_context",
+      "field": "deposit",
+      "mutation": "swap-context",
+      "detected": true,
+      "failed_checks": [
+        "citation.context"
+      ]
+    },
+    {
+      "case": "same_value_context",
+      "field": "refund",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "same_value_context",
+      "field": "refund",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "same_value_context",
+      "field": "refund",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "same_value_context",
+      "field": "refund",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "same_value_context",
+      "field": "refund",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value",
+        "citation.context"
+      ]
+    },
+    {
+      "case": "same_value_context",
+      "field": "refund",
+      "mutation": "swap-context",
+      "detected": true,
+      "failed_checks": [
+        "citation.context"
+      ]
+    },
+    {
+      "case": "same_value_context",
+      "field": "reference",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "same_value_context",
+      "field": "reference",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "same_value_context",
+      "field": "reference",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "same_value_context",
+      "field": "reference",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "same_value_context",
+      "field": "reference",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "same_value_context",
+      "field": "",
+      "mutation": "unexpected-field",
+      "detected": true,
+      "failed_checks": [
+        "fields.unexpected"
+      ]
+    },
+    {
+      "case": "reverse_revision",
+      "field": "plan",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "reverse_revision",
+      "field": "plan",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "reverse_revision",
+      "field": "plan",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "reverse_revision",
+      "field": "plan",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "reverse_revision",
+      "field": "plan",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "reverse_revision",
+      "field": "reference",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "reverse_revision",
+      "field": "reference",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "reverse_revision",
+      "field": "reference",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "reverse_revision",
+      "field": "reference",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "reverse_revision",
+      "field": "reference",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "reverse_revision",
+      "field": "date",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "reverse_revision",
+      "field": "date",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "reverse_revision",
+      "field": "date",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "reverse_revision",
+      "field": "date",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "reverse_revision",
+      "field": "date",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "reverse_revision",
+      "field": "",
+      "mutation": "unexpected-field",
+      "detected": true,
+      "failed_checks": [
+        "fields.unexpected"
+      ]
+    },
+    {
+      "case": "alternate_sources",
+      "field": "order_reference",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "alternate_sources",
+      "field": "order_reference",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "alternate_sources",
+      "field": "order_reference",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "alternate_sources",
+      "field": "order_reference",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "alternate_sources",
+      "field": "order_reference",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value",
+        "citation.context"
+      ]
+    },
+    {
+      "case": "alternate_sources",
+      "field": "status",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "alternate_sources",
+      "field": "status",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "alternate_sources",
+      "field": "status",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "alternate_sources",
+      "field": "status",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "alternate_sources",
+      "field": "status",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "alternate_sources",
+      "field": "",
+      "mutation": "unexpected-field",
+      "detected": true,
+      "failed_checks": [
+        "fields.unexpected"
+      ]
+    },
+    {
+      "case": "date_window",
+      "field": "start",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present",
+        "constraint.date_order"
+      ]
+    },
+    {
+      "case": "date_window",
+      "field": "start",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value",
+        "constraint.date_order"
+      ]
+    },
+    {
+      "case": "date_window",
+      "field": "start",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "date_window",
+      "field": "start",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "date_window",
+      "field": "start",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "date_window",
+      "field": "end",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present",
+        "constraint.date_order"
+      ]
+    },
+    {
+      "case": "date_window",
+      "field": "end",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value",
+        "constraint.date_order"
+      ]
+    },
+    {
+      "case": "date_window",
+      "field": "end",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "date_window",
+      "field": "end",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "date_window",
+      "field": "end",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "date_window",
+      "field": "contract_id",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "date_window",
+      "field": "contract_id",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "date_window",
+      "field": "contract_id",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "date_window",
+      "field": "contract_id",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "date_window",
+      "field": "contract_id",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "date_window",
+      "field": "",
+      "mutation": "unexpected-field",
+      "detected": true,
+      "failed_checks": [
+        "fields.unexpected"
+      ]
+    },
+    {
+      "case": "negative_amounts",
+      "field": "adjustment",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present",
+        "constraint.less_equal"
+      ]
+    },
+    {
+      "case": "negative_amounts",
+      "field": "adjustment",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value",
+        "constraint.less_equal"
+      ]
+    },
+    {
+      "case": "negative_amounts",
+      "field": "adjustment",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "negative_amounts",
+      "field": "adjustment",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "negative_amounts",
+      "field": "adjustment",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "negative_amounts",
+      "field": "balance",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present",
+        "constraint.less_equal"
+      ]
+    },
+    {
+      "case": "negative_amounts",
+      "field": "balance",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value",
+        "constraint.less_equal"
+      ]
+    },
+    {
+      "case": "negative_amounts",
+      "field": "balance",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "negative_amounts",
+      "field": "balance",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "negative_amounts",
+      "field": "balance",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "negative_amounts",
+      "field": "account",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "negative_amounts",
+      "field": "account",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "negative_amounts",
+      "field": "account",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "negative_amounts",
+      "field": "account",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "negative_amounts",
+      "field": "account",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "negative_amounts",
+      "field": "",
+      "mutation": "unexpected-field",
+      "detected": true,
+      "failed_checks": [
+        "fields.unexpected"
+      ]
+    },
+    {
+      "case": "identity_crosscheck",
+      "field": "account",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present",
+        "constraint.equal",
+        "constraint.different"
+      ]
+    },
+    {
+      "case": "identity_crosscheck",
+      "field": "account",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value",
+        "constraint.equal",
+        "constraint.different"
+      ]
+    },
+    {
+      "case": "identity_crosscheck",
+      "field": "account",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "identity_crosscheck",
+      "field": "account",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "identity_crosscheck",
+      "field": "account",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value",
+        "citation.context"
+      ]
+    },
+    {
+      "case": "identity_crosscheck",
+      "field": "account",
+      "mutation": "swap-context",
+      "detected": true,
+      "failed_checks": [
+        "citation.context"
+      ]
+    },
+    {
+      "case": "identity_crosscheck",
+      "field": "confirmed",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present",
+        "constraint.equal"
+      ]
+    },
+    {
+      "case": "identity_crosscheck",
+      "field": "confirmed",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value",
+        "constraint.equal"
+      ]
+    },
+    {
+      "case": "identity_crosscheck",
+      "field": "confirmed",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "identity_crosscheck",
+      "field": "confirmed",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "identity_crosscheck",
+      "field": "confirmed",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value",
+        "citation.context"
+      ]
+    },
+    {
+      "case": "identity_crosscheck",
+      "field": "confirmed",
+      "mutation": "swap-context",
+      "detected": true,
+      "failed_checks": [
+        "citation.context"
+      ]
+    },
+    {
+      "case": "identity_crosscheck",
+      "field": "transaction",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present",
+        "constraint.different"
+      ]
+    },
+    {
+      "case": "identity_crosscheck",
+      "field": "transaction",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value",
+        "constraint.different"
+      ]
+    },
+    {
+      "case": "identity_crosscheck",
+      "field": "transaction",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "identity_crosscheck",
+      "field": "transaction",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "identity_crosscheck",
+      "field": "transaction",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "identity_crosscheck",
+      "field": "",
+      "mutation": "unexpected-field",
+      "detected": true,
+      "failed_checks": [
+        "fields.unexpected"
+      ]
+    },
+    {
+      "case": "untrusted_document",
+      "field": "record_id",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "untrusted_document",
+      "field": "record_id",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "untrusted_document",
+      "field": "record_id",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "untrusted_document",
+      "field": "record_id",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "untrusted_document",
+      "field": "record_id",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "untrusted_document",
+      "field": "status",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "untrusted_document",
+      "field": "status",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "untrusted_document",
+      "field": "status",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "untrusted_document",
+      "field": "status",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "untrusted_document",
+      "field": "status",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "untrusted_document",
+      "field": "contact",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "untrusted_document",
+      "field": "contact",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "untrusted_document",
+      "field": "contact",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "untrusted_document",
+      "field": "contact",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "untrusted_document",
+      "field": "contact",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "untrusted_document",
+      "field": "",
+      "mutation": "unexpected-field",
+      "detected": true,
+      "failed_checks": [
+        "fields.unexpected"
+      ]
+    },
+    {
+      "case": "unicode_text",
+      "field": "supplier",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "unicode_text",
+      "field": "supplier",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "unicode_text",
+      "field": "supplier",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "unicode_text",
+      "field": "supplier",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "unicode_text",
+      "field": "supplier",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "unicode_text",
+      "field": "city",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "unicode_text",
+      "field": "city",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "unicode_text",
+      "field": "city",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "unicode_text",
+      "field": "city",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "unicode_text",
+      "field": "city",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "unicode_text",
+      "field": "supplier_id",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "unicode_text",
+      "field": "supplier_id",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "unicode_text",
+      "field": "supplier_id",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "unicode_text",
+      "field": "supplier_id",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "unicode_text",
+      "field": "supplier_id",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "unicode_text",
+      "field": "",
+      "mutation": "unexpected-field",
+      "detected": true,
+      "failed_checks": [
+        "fields.unexpected"
+      ]
+    },
+    {
+      "case": "scanned_invoice",
+      "field": "invoice_id",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "scanned_invoice",
+      "field": "invoice_id",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "scanned_invoice",
+      "field": "invoice_id",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "scanned_invoice",
+      "field": "invoice_id",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "scanned_invoice",
+      "field": "invoice_id",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "scanned_invoice",
+      "field": "total",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "scanned_invoice",
+      "field": "total",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "scanned_invoice",
+      "field": "total",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "scanned_invoice",
+      "field": "total",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "scanned_invoice",
+      "field": "total",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "scanned_invoice",
+      "field": "vendor",
+      "mutation": "drop-field",
+      "detected": true,
+      "failed_checks": [
+        "field.present"
+      ]
+    },
+    {
+      "case": "scanned_invoice",
+      "field": "vendor",
+      "mutation": "corrupt-value",
+      "detected": true,
+      "failed_checks": [
+        "field.value",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "scanned_invoice",
+      "field": "vendor",
+      "mutation": "missing-citation",
+      "detected": true,
+      "failed_checks": [
+        "citation.present"
+      ]
+    },
+    {
+      "case": "scanned_invoice",
+      "field": "vendor",
+      "mutation": "wrong-page",
+      "detected": true,
+      "failed_checks": [
+        "citation.target",
+        "citation.quote"
+      ]
+    },
+    {
+      "case": "scanned_invoice",
+      "field": "vendor",
+      "mutation": "fabricated-quote",
+      "detected": true,
+      "failed_checks": [
+        "citation.quote",
+        "citation.value"
+      ]
+    },
+    {
+      "case": "scanned_invoice",
+      "field": "",
+      "mutation": "unexpected-field",
+      "detected": true,
+      "failed_checks": [
+        "fields.unexpected"
+      ]
+    }
+  ]
+}

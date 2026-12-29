@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doctestkit"
+version = "0.2.0"
+description = "Local-first document AI testing, OCR, source verification and regression analysis"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "DocTestKit contributors"}]
+keywords = ["document-extraction", "rag", "pdf", "testing", "evaluation", "citations"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Testing",
+  "Topic :: Text Processing"
+]
+dependencies = ["pypdf>=5,<7", "reportlab>=4,<5", "pydantic>=2.8,<3"]
+
+[project.optional-dependencies]
+ocr = ["pypdfium2>=4.30,<6", "Pillow>=10,<14"]
+
+[project.scripts]
+doctestkit = "doctestkit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+doctestkit = ["web/*.html", "web/*.css", "web/*.js"]
